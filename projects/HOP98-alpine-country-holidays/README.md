@@ -46,6 +46,9 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **GEO:** client wants Alpine cited in Google AI Overview.
 - **Content:** seasonal pivot to **summer** (little snow) — Thredbo/Jindabyne/Crackenback activities, spas, cafés, restaurants, trout fishing, Kosciuszko, Christmas in Jindabyne. Remove "Birchwood" mentions.
 - **Note:** Thredbo properties Omaru 3 & 4 drop off from end Aug.
+- **Two sites in scope:** alpinecountryholidays.com.au (bookings) + **alpinecountryproperties.com.au** (property management) — client sent access to the properties site + its GBP (~17 Nov) to optimise "property management Jindabyne".
+- **Publishing flow:** Tin drafts (Google Docs) → AM **An** sends to client (Peter/Joan) → publish. Nov batch (5 posts incl. Christmas in Jindabyne) delivered 30 Nov, client OK'd to publish 2 Dec after stripping all "Birchwood" mentions.
+- **Tech:** website font rendering inconsistent — Tin couldn't fix via CMS; likely needs web-dev/host access.
 
 ## December 2026 tasks (from Masterfile "5. Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. Honest note: the Dec/Nov blocks are empty._

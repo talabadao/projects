@@ -46,6 +46,7 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Content:** Nov batch = 8 wine-pairing / seasonal articles (food pairings, Noel, Tết, wedding/banquet wine).
 - **Lead channels:** Zalo OA = high purchase-intent messages (main inflow from website); Messenger mostly from FB ads; hotline low.
 - **Reporting note:** keyword ranking pulled for the 1st–30th each month; data unreliable for some keywords → manual SERP check when insight and ranking table disagree.
+- **⚠ Blocking (assets):** client hasn't provided real product / gift-box photos or a Tết visual catalogue → team is using a shared Dropbox "Bottle Shots" + **AI-generated placeholders**; repeated follow-ups. AM **Jenn** wants **completion dates** for the 4 Tết pages to show the client. ~8 articles/mo; content by Daisy/Khánh.
 
 ## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. "Lived" = published; blank status = not yet published. All pending review._

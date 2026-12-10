@@ -49,6 +49,7 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
   - **Ingentiq** AI-visibility tool: refresh competitor list (Amber to send 4–5 preferred competitors).
 - **GBP:** monthly posts (Nov due EOW, Dec following week).
 - _Context:_ Black Friday hotel revenue ≈ A$210k (SEO = organic side of that; PPC separate).
+- **Report cadence:** internal by 4th–5th, internal review 7th, send to client 7th; internal prep 8 Dec ahead of the 9 Dec client meeting (where the new report requirements landed). Client contacts Amber/Flo; reports must give clear reasons for any metric drop. Nov SEO report done 4 Dec, full report ready 7 Dec.
 
 ## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. Status "Brief"/blank; blank = not yet started._

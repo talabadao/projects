@@ -52,7 +52,8 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 _Distilled from the cloned Masterfile — foundation phase; Dec items are technical, not articles._
 
 - **4 Infrastructure / "Optimize" drafts (not articles):** Homepage (_hostel brisbane_ 1,300; incl. remove noindex, single H1, meta, Hotel/LodgingBusiness schema, GA4/GTM); Rooms / Private-rooms pages (_private room brisbane_); Events / Things-to-do hub (_things to do in brisbane_, _brisbane to gold coast_ 4,400); Site-wide technical (AI-crawler access, sitemap, /llms.txt, NAP lock, GSC/GA4).
-- **November status:** no November rows — the plan starts at Dec (foundation). Velocity articles are placeholdered Jan–Jul 2027. **Nothing to publish yet.**
+- **⚠ URGENT (blocks all organic · from Drive audit):** homepage serves a `noindex` robots meta tag — inspect in GSC and remove (check Elementor/SEO plugin). Also: **8 H1s** incl. an "An error occurred." H1 from a broken embed; a stray canonical pointing to a YouTube URL; 0 structured-data blocks. robots.txt (Cloudflare) blocks GPTBot/ClaudeBot/Google-Extended/CCBot — decide which AI crawlers to allow + publish /llms.txt.
+- **November status:** no November rows — the plan starts at Dec (foundation). Velocity articles are placeholdered Jan–Jul 2027. **Nothing to publish yet.** (Onboarding Access-Check tab shows all platforms unconfirmed — reconcile with the GA4/GSC access noted in Slack.)
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

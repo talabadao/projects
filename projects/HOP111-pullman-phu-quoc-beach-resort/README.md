@@ -43,7 +43,8 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Property:** Pullman Phu Quoc Beach Resort (Accor), Phú Quốc.
 - **Content:** Nov batch = Phú Quốc attractions (ngọc trai / pearl [revamp], suối tranh, dinh cậu, thị trấn Dương Đông, VinWonders). Ad-hoc requests: seafood-buffet page (EN+VI), festive *House of Enchantment* 2026, APEC/press-feature blog (báo Quốc Tế / MICE).
 - **GEO insight:** rising bookings attributed to **ChatGPT referral**, but from unusual countries → likely group/business travel; AM following up with client for optimisation angle.
-- **Ops:** GA4 access was lost and restored via phone verification (contact via AM Theo).
+- **Ops:** GA4 access was lost and restored via phone verification (contact via AM Theo). AM = Theo, PIC = Tin (publishing delegated to Phương when Tin is off); client-side contact chị Linh.
+- **Published 3 Dec:** World & Vietnam press report, Seafood Buffet, *House of Enchantment* festive (Phương published while Tin off). Monthly report delivered 8 Dec (after urgent follow-up before a client GM meeting).
 
 ## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. "Publish" = published; blank = not yet published._

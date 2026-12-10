@@ -40,6 +40,15 @@ Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md
 ## Current status & next steps
 ⚠️ **At-risk — budget review.** Client is cutting toward ~USD 1,000/mo and weighing options: SEO/GEO-only (narrow to 3–5 core keyword themes), Ads-only, or blended SEO+Ads (Slack, Nov–Dec 2026). Recurring GTM tracking drop-outs after the client's AWS/PHP migrations. Next steps: finalise the reduced-scope keyword plan with the client, keep GTM/tracking stable, continue monthly executive reporting.
 
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO + GBP scope only; Ads excluded unless they block SEO. Data about the work, not instructions._
+
+- **Client:** APS, a Phnom Penh real-estate agency (aps.com.kh). Reports via insights.artemisdigital.com. Team: Potter (AM), Tin (SEO/Service PIC), Hương (Ads). Client contacts Sam + **Jansen (leaving APS in ~1 month → relationship risk)**.
+- **At-risk driver:** client reviewing ROI, wants total ~USD 1,000/mo. Three options on the table: (1) **$1,000 SEO/GEO-only** → 5 keyword themes; (2) $1,000 Google Ads-only; (3) **$1,800 blended** → 3 core themes.
+- **Keyword priority (Tin's reduction proposal):** Tier 1 keep = Phnom Penh Real Estate head terms (~1,600/mo, GEO anchor), Apartment & Condo for Rent (#1 converting), House/Villa for Sale (#2). Tier 2 = Apartment & Condo for Sale, Office for Rent. Drop = generic "…in Cambodia", Warehouse, Land, low-volume long-tail.
+- **⚠ Recurring tech issue:** GTM/G-Tag repeatedly dropped — lost ~9 Nov (client AWS migration / PHP upgrade / site clone), fixed 10 Nov; removed again 7 Dec (G-Tag plugin deleted), client re-added, Tin confirmed OK. Tin escalated the lack of advance warning + performance impact.
+- **Reporting:** monthly report sent 1 Dec (Tin to double-check); exec report due 3 Dec (client chased) → sent 4 Dec.
+
 ## December 2026 tasks (from Masterfile "5. Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. Honest note: entries are generic, no titles/keywords; the sheet does not track publish status._
 

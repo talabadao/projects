@@ -45,7 +45,9 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Translation:** Thai versions must be proofread by a fluent Thai speaker against the EN (no raw machine translation); deliver EN + all agreed languages together.
 - **Gavin interview piece:** draft from client-answered questions (AD prepared the question list), don't fabricate.
 - **Dec–Feb plan:** festive — Christmas + NYE (both branches), CNY ready in Dec, Songkran in Feb.
-- **Also requested:** Executive report; consolidate backlinks (only AD-created ones); update actual traffic + AI visibility in the SEO/GEO plan; Polylang language switcher is separate from translation QA.
+- **Also requested:** Executive report (duplicate the Crowne Canva template; differentiate **Bangkok vs Khon Kaen**); consolidate backlinks (only AD-created since project start); update actual traffic + AI visibility in the SEO/GEO plan; Polylang language switcher is separate from translation QA.
+- **Capacity & setup:** ~5 articles/mo (flex 6). Thai proofreading process starts officially in **December** (proofreader Elle). GA4/GTM provided (GTM-TCCXSLS4); client added 2 plan tabs (Hotel Promotion BKK + Khon Kaen) to fold into content.
+- **Latest (9–10 Dec):** Potter approved 2 pieces, then said the remaining drafts are "good to go, proceed" (drop event-expired ones) and asked for a **multi-month topic plan incl. Dec by end of week**. Blog-page redesign (Figma "Discover Blog Hub") awaits Potter's detailed publishing requirements.
 
 ## December 2026 tasks (from Masterfile "4. Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. Honest note: the Dec/Nov blocks are unfilled template rows._
