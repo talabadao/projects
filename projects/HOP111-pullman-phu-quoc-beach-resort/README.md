@@ -35,8 +35,15 @@ Pullman's flagship **5-star beachfront resort** (Accor) on Bai Truong / Long Bea
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — monthly SEO/GEO delivery. Content published in the **Moments** section of pullmanphuquoc.com; frequent ad-hoc client blog requests.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Property:** Pullman Phu Quoc Beach Resort (Accor), Phú Quốc.
+- **Content:** Nov batch = Phú Quốc attractions (ngọc trai / pearl [revamp], suối tranh, dinh cậu, thị trấn Dương Đông, VinWonders). Ad-hoc requests: seafood-buffet page (EN+VI), festive *House of Enchantment* 2026, APEC/press-feature blog (báo Quốc Tế / MICE).
+- **GEO insight:** rising bookings attributed to **ChatGPT referral**, but from unusual countries → likely group/business travel; AM following up with client for optimisation angle.
+- **Ops:** GA4 access was lost and restored via phone verification (contact via AM Theo).
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

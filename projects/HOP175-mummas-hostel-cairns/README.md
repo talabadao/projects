@@ -37,8 +37,15 @@ Mumma's Hostel Cairns is a **backpacker hostel in Cairns, QLD** (Mahony Group, A
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-New — SEO/GEO Plan done (through P04f) → entering P05
-_Details: TBD — latest in Asana + Masterfile._
+Active — new client. SEO/GEO + Social Media + Meta Ads (Mahony Group). SEO/GEO plan shared 4 Dec; social strategy due 17 Dec.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Business:** Mumma's Hostel Cairns — backpacker hostel, **Mahony Group** (with City Backpackers + The Ritz for Backpackers). Marketing contact: Mahony Group marketing / Max Gibson.
+- **Setup:** GA4 + GTM done; website access received; Meta access being confirmed; GA4 ownership shared to Mahony Group marketing.
+- **Social:** 12 posts/month; media library limited (no video) → content **Option 1** (AD briefs + shot lists, client captures raw). Strategy delivery by **17 Dec**; Meta Business setup to be guided in upcoming meetings.
+- **SEO/GEO plan:** delivered 4 Dec (see Masterfile / Plan links above).
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

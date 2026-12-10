@@ -35,8 +35,17 @@ _TBD — pull from Drive Onboarding + Plan._
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — multilingual SEO/GEO on the IHG microsite (icosaka.com). First Japan client; contract-renewal reporting in progress.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Property:** InterContinental Osaka (IHG microsite icosaka.com). Languages: **EN + Japanese + Korean** (Chinese traditional/simplified being scoped as a 4th).
+- **Traffic profile:** F&B/restaurant pages drive most organic traffic; skews **domestic Japanese**, spiking with local seasonality (Golden Week, Obon, Silver Week, Year-End/New Year — anticipate ~1 month ahead). **Yahoo.co.jp** is a major JP source → split from yahoo.com in reports from Nov onward.
+- **GEO:** Gemini citation gap; AI traffic may be misclassified as "direct" in GA4 (methodology being documented for client).
+- **Constraints (IHG-owned):** no access to IHG hosting / GBP; can't place GTM on the IHG booking engine → booking attribution limited; microsite was redirected in Oct during a PHP upgrade.
+- **Content:** 2 months delivered at a time with a feedback deadline. JP/KR require **native proofreading** — client flagged grammar errors, mistranslations, wrong admission prices, leftover editorial notes, URL/article mismatches.
+- **Renewal:** executive report (Aug→Nov 2026) + a 12-month 2027 forecast plan requested.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

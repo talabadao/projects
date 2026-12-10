@@ -35,8 +35,17 @@ _TBD — pull from Drive Onboarding + Plan._
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO delivery on the client-managed site (balinusadua.holidayinnresorts.com). Executive report due 22 Dec for renewal. Needs consistent reporting (past engagement gaps flagged).
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Property:** Holiday Inn Resort Bali Nusa Dua (IHG) — **family resort**, Nusa Dua, Bali.
+- **Positioning correction (client):** it's a family resort, **not MICE** — re-angle the "Meeting Room" piece toward **seaside weddings**; re-angle "Best Business Resort" toward either stay-near-ITDC-for-conferences or a *Breakfast On Us* family-stay angle. Emphasise kids facilities (4 pools incl. kids pool, Kids' Club, Kids Stay & Eat Free).
+- **Dec rainy-season angle:** flood-free, safe **covered drop-off**, low-traffic/quiet area, smooth transport.
+- **Content:** Nov = Lunar New Year + Christmas (published), Meeting Room + Best Business Resort (revising per above).
+- **Constraints (IHG-owned):** client manages only balinusadua.holidayinnresorts.com; IHG owns the main site + GBP and doesn't allow agency GTM on the booking engine → flag attribution gaps in reports. Cyber Sale pop-up handled on-site (dates to match the offer page).
+- **Reporting:** Nov report + **executive report (1 Aug → 30 Nov)** due **22 Dec** for the renewal discussion.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

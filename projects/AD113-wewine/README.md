@@ -37,8 +37,15 @@ WeWine is the retail wine arm of **Công ty TNHH Đa Lộc** — an importer/dis
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — monthly SEO/GEO delivery + web maintenance. Pushing Tết (Lunar New Year) gifting pages for Dec.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Dec focus:** Tết gifting pages — *Hộp Quà Tết Rượu Vang*, *Quà Tặng Rượu Vang*, EN *Wine Gifts* / *Tet Wine Gifts Box*. UX/UI: finish **product review ratings** (CTR + product-view UX); direct-order offer on-site to replace QR/contact _(pending — client may have no offer to showcase)_.
+- **Content:** Nov batch = 8 wine-pairing / seasonal articles (food pairings, Noel, Tết, wedding/banquet wine).
+- **Lead channels:** Zalo OA = high purchase-intent messages (main inflow from website); Messenger mostly from FB ads; hotline low.
+- **Reporting note:** keyword ranking pulled for the 1st–30th each month; data unreliable for some keywords → manual SERP check when insight and ranking table disagree.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

@@ -35,8 +35,17 @@ Family-owned (since 1967) vertically-integrated **womenswear OEM/ODM manufacture
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — monthly SEO/GEO delivery (lead-gen focus). Monthly report expected ~2nd–3rd of each month.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Business:** B2B garment/apparel manufacturing (Capital World Group; sub-brands **HP Vina Garment**, **Kiara Garments**). Primary market: **US**.
+- **Goal:** Organic lead generation via website form. Conversion event moved `Form_submit` → `generate_lead` (plus `form_start` breakdown).
+- **Lead-quality issue (client feedback):** inflow skews to small-quantity / wrong-industry inquiries (sportswear, menswear, school uniforms). Client wants **large-volume womenswear** buyers (5,000+ pieces).
+  - Actions: add form fields — expected quantity tier (`lead_quantity_tier`), company name, country/market (`lead_region`) — to qualify/filter; **reposition CWG on Google + AI** as womenswear + large-volume specialist.
+- **Content:** Nov–Dec top-of-funnel **fabric-material cluster** (wool/merino, silk, polyamide, linen, elastane, cupro, woven, polyester, cotton types, bamboo, GSM/fabric weight) + garment-making / OEM-vs-ODM / Vietnam knitwear pieces + **HP Vina landing page**.
+- **Watch:** client repeatedly flags Ninh Bình vs Nam Định mix-ups and HP Vina / Kiara asset swaps — proofread location + brand facts.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

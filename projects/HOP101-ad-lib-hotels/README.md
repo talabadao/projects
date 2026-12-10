@@ -35,8 +35,17 @@ _TBD — pull from Drive Onboarding + Plan._
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO delivery, **content approval currently blocked by client owner**. Content split 80% Bangkok / 20% Khon Kaen. Meta + Google Ads scope signed separately from 1 Jan 2027.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Property:** Ad Lib Bangkok + Ad Lib Khon Kaen (Thailand).
+- **⚠ Blocker (owner Khun Gavin):** Nov drafts **and** the proposed topic list are **not approved** — articles read "too AI-generated / generic". Wants **editorial** pieces: specific local recommendations, an afternoon-near-the-hotel itinerary style ("where the Ad Lib team would actually send guests"), Benjakitti park, M Sphere/Emporium/EmQuartier, healthcare/wellness. SEO/GEO keywords worked in where they fit.
+- **Translation:** Thai versions must be proofread by a fluent Thai speaker against the EN (no raw machine translation); deliver EN + all agreed languages together.
+- **Gavin interview piece:** draft from client-answered questions (AD prepared the question list), don't fabricate.
+- **Dec–Feb plan:** festive — Christmas + NYE (both branches), CNY ready in Dec, Songkran in Feb.
+- **Also requested:** Executive report; consolidate backlinks (only AD-created ones); update actual traffic + AI visibility in the SEO/GEO plan; Polylang language switcher is separate from translation QA.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

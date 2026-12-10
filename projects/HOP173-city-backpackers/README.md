@@ -37,8 +37,16 @@ City Backpackers ('City Backpackers HQ') is a **backpacker hostel** brand (Mahon
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-New — SEO/GEO Plan done (through P04f) → entering P05
-_Details: TBD — latest in Asana + Masterfile._
+Active — new client. SEO/GEO + Social Media (6 months) + Meta Ads (3 months, up to 3 of 5 properties, TBC). Contract start **1 Nov 2026**. SEO/GEO plan shared 4 Dec.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Business:** City Backpackers — backpacker hostel, **Mahony Group** (Australia); sister properties Mumma's Hostel Cairns + The Ritz for Backpackers.
+- **SOW (SEO/GEO):** 2–3 keyword themes (low/med/high competition), full technical + GEO audit (speed, CWV, indexation, structured data, internal linking, AI-crawlability / answer-block), GEO optimisation for AI platforms, content creation, monthly reporting, strategy workshop, live performance dashboard (SERP/traffic/conversion/AI-traffic).
+- **Access:** GA4 / GSC / CMS / GBP ok; GTM pending; note GA4 tag was newly placed (ask client to share the pre-existing tag).
+- **Social:** 12 posts/month; media library limited → content **Option 1** (AD provides monthly briefs + shot lists, client staff captures raw photos/short videos).
+- **SEO/GEO plan:** delivered 4 Dec (see Masterfile / Plan links above).
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

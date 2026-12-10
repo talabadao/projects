@@ -35,8 +35,16 @@ _TBD — pull from Drive Onboarding + Plan._
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO delivery (6-month prepaid engagement, service Oct 2026 → Mar 2027). Thai-first content workflow.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Business:** Bonjour — Thai bakery / F&B chain, multi-store (bonjourthailand.com).
+- **Content strategy:** articles **< 350 words**; submit **Thai content for approval first**, then English. Client prioritises TH content.
+- **Translation pain point:** client (and the previous agency) found TH translations unnatural → now using a Thai freelancer + proofreader; search-intent calls — keep "snack box" in English, translate "franchise" (แฟรนไชส์); keep header/footer terms consistent.
+- **Location/store page:** demo built to capture "bakery + area/mall" listicle keywords and add franchise-credibility; store data being confirmed with client for **GBP audit + store pages**. Fix map pins before go-live.
+- **Content:** Nov bakery listicles (best bakeries Bangkok, Fashion Island, Central Pinklao, mall bakeries, affordable bakery).
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

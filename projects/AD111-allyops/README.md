@@ -37,8 +37,16 @@ AllyOps is a **boutique outsourcing / BPO partner for startups & SMEs**, running
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO delivery **+ website rebuild (Wix → WordPress)** starting Dec. Strategy pivoted to E-E-A-T / high-intent clusters.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Business:** AllyOps — boutique BPO / outsourcing for startups & SMEs (gaming / SaaS focus), hybrid Cebu team; site yourallyops.com.
+- **SEO pivot:** away from high-volume keyword listicles → **E-E-A-T + data-annotation and content-moderation clusters** (high-intent, "AI-proof" expertise). Rationale given to client: Google Helpful Content updates + LLM answer-shift penalise generic/listicle content; metrics shift to E-E-A-T, search-intent utility, engagement depth, conversion. Client (Nick) was concerned about low inquiries → report must address this.
+- **Content:** Nov = BPO Philippines (revamp) + data annotation / content moderation / in-game chat moderation / moderation-guidelines (new). Keep 1–2 customer-support pieces.
+- **Website rebuild:** kickoff Dec — review onboarding/brand/current site, competitor + design refs, draft sitemap & page structure with SEO input. Internal review **16 Dec**, share with client **17 Dec**. Website onboarding form received.
+- **Site tasks:** careers page + contact form routing to jobs@ (done), contact/about dropdown fixes.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

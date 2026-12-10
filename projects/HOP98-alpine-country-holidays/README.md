@@ -35,8 +35,17 @@ Boutique holiday-rental & property-management agency in **Jindabyne, NSW Snowy M
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO + GBP delivery (+ Google Ads via separate pod). Summer-season pivot; **priority #1 = grow managed-property count**.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Business:** Alpine Country Holidays — holiday-home letting + property management, **Jindabyne / Lake Crackenback, Snowy Mountains NSW**.
+- **Top priority (owner Peter):** increase managed properties to **+4 by May 2027**; focus Lake Crackenback + heavily promote Edge 1 and Alpine Digs.
+- **Local SEO / GBP:** fix Google Maps label visibility for the Alpine business listing — added secondary categories (Apartment Rental Agency, Property Rental Agency, Property Management Company), nudged pin out of a crowded cluster, and recommended review-building (Alpine 61 reviews vs Belle Property 98, Birchwood 1,174). Target "property management Jindabyne" keywords; request owner/manager GBP access.
+- **GEO:** client wants Alpine cited in Google AI Overview.
+- **Content:** seasonal pivot to **summer** (little snow) — Thredbo/Jindabyne/Crackenback activities, spas, cafés, restaurants, trout fishing, Kosciuszko, Christmas in Jindabyne. Remove "Birchwood" mentions.
+- **Note:** Thredbo properties Omaru 3 & 4 drop off from end Aug.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

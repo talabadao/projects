@@ -37,8 +37,18 @@ Jackalope Hotel is a luxury, design-led boutique hotel on the **Mornington Penin
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO + GBP delivery (PPC/Meta run by a separate pod). Monthly report completed by 5th, sent to client on 7th.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Property:** Jackalope — luxury boutique hotel, Mornington Peninsula VIC. On-property venues **Rare Hare** (vineyard restaurant) and **Doot Doot Doot** (fine dining).
+- **Client (Amber) SEO asks:**
+  - Dec report to add an **Oct-vs-Dec like-for-like** comparison (period without a major campaign) to isolate organic performance from the Black Friday spike — keep the standard Nov-vs-Dec too.
+  - Add **day-by-day organic conversions** (bookings + revenue).
+  - **Ingentiq** AI-visibility tool: refresh competitor list (Amber to send 4–5 preferred competitors).
+- **GBP:** monthly posts (Nov due EOW, Dec following week).
+- _Context:_ Black Friday hotel revenue ≈ A$210k (SEO = organic side of that; PPC separate).
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

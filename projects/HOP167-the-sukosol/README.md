@@ -35,8 +35,16 @@ _TBD — pull from Drive Onboarding + Plan._
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO + homepage redesign + web maintenance. Official name confirmed: **The Sukosol Hotel, Bangkok**. SEO/GEO plan approved; content publishing underway.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Positioning (from plan meeting):** lead with **BTS + Airport Rail Link convenience** and shopping access (same BTS line to Siam/Central World/Paragon/Chatuchak); Pratunam/Watergate is edge-of-area — don't overclaim. Add **Thai domestic-traveller** content. Competitor-hotel listicles diluted across budget/mid/luxury + boutiques.
+- **Content fixes:** drop Tomorrowland/Wonderfruit (held in Pattaya/Chonburi, not Bangkok) → use Bangkok-specific recurring events (*Christmas in Bangkok*, *Vijit Chao Phraya*, firework/Loy Krathong/NYE). EN+TH required; TH needs a native copywriter.
+- **Homepage redesign:** Figma → live demo (hero video desktop / static mobile, 9-room grid, auto "latest updates", sustainability section); EN+TH copy approved per section before publish.
+- **Technical:** PHP upgraded (was 8.1, vuln); **switched Yoast → Rank Math** (free redirects); GSC historical-data / wrong-address issue being resolved.
+- **⚠ Security:** **malware found on thesukosol.com** (fake plugins — "Forge Bridge", "Helix Plugin", etc. — stealing admin creds, hidden admin accounts) active since ~late Aug; AD Dev team cleaned it up at no extra cost (goodwill). Upsell openings: agency-managed hosting + a new website in 2027.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

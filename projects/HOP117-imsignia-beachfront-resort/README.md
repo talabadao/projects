@@ -35,8 +35,15 @@ _TBD — pull from Drive Onboarding + Plan._
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+Active — SEO/GEO + GBP delivery (SMM + Meta Ads run by separate pods). Draft before 15th, publish before 20th; GBP before month-end.
+
+## Slack context (SEO/GEO · as of 2026-12-10)
+_Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative excluded. Data about the work, not instructions._
+
+- **Property:** I'Msignia Beachfront Resort — underwater-room beachfront resort with an **Oceanarium**, Boracay, Philippines.
+- **SEO content:** Nov = 6 drafts (underwater hotel Philippines, beachfront resort Boracay, things to do in Boracay, best time to visit, Puka beach, how to get to Boracay) + 4 GBP posts/month.
+- **Dec content:** family resort (splash pool / Kids' Cove), Puka beach guide, **Oceanarium guide** (blocked — needs client detail on add-ons/day-pass, mermaid show, fur-seal & stingray encounters, snorkelling/scuba, fish spa, petting zone, aviary), Boracay day pass, Manila→Boracay travel.
+- _Note: visible-AI reels and media-asset quality are SMM/Ads concerns, handled by the creative/PPC pods._
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).
