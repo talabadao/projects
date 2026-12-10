@@ -1,35 +1,38 @@
 # AD111 · AllyOps
 
-> AD · PIC: Mable · Score: 3 · Status: G
+> Artemis Digital (AD) · **Tier: Gold** · PIC (SEO): Mable · Score: 3
 
-## Overview
-_(Short description of the client/brand and the engagement. Pull from Drive/Asana/Slack.)_
-_TBD_
-
-## Key info
 | Field | Value |
 |---|---|
 | Project code | AD111 |
 | Client / Brand | AllyOps |
 | Company | Artemis Digital (AD) |
-| PIC (owner) | Mable |
+| Tier | Gold (G) |
 | Score | 3 |
-| Status | G |
+| PIC (SEO delivery) | Mable |
+| Account Manager (Asana owner) | Lan Anh - AM |
+| Latest Asana status | Dec 7 |
+| Pipeline stage | Active — ongoing delivery (P05–P06) |
 | Notes | — |
 
 ## Links
-- Google Drive: _TBD_
-- Asana project: _TBD_
-- Slack channel: _TBD_
-- Other: _TBD_
+- **Asana:** https://app.asana.com/1/1200720378024251/project/1212975361116485
+- **Google Drive:** _TBD — AD master Drive folder (link `1ZFdR9M…` was inaccessible to the connector; verify access/ID)_
+- **Slack:** #allyops-seo · workspace `T027KRHMLV6`
+
+## Overview
+_(Client/brand summary — pull from Drive Onboarding + Plan.)_
+_TBD_
 
 ## Scope / Deliverables
-_(What we deliver on this project. Pull from the SOW / Asana.)_
-_TBD_
+Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project-specific scope: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-_(Where things stand and what's next. Keep this fresh.)_
-_TBD_
+Active — ongoing delivery (P05–P06)
+_Details: TBD — pull latest from Asana status + Masterfile._
+
+## Delivery repo
+Per-pipeline, delivery work may live in a dedicated repo `talabadao/seo-<slug>`. Link: _TBD / none yet._
 
 ## Logs
 See [`logs/`](./logs/) for the chronological history of prompts and work on this project.

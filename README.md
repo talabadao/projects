@@ -23,7 +23,7 @@ It exists so that:
 
 ## 2. The team — Pod D ("Tín's team")
 
-**Pod D · 18 projects · score 42** — Status spread: `D 1 · P 5 · G 7 · S 3`
+**Pod D · 18 projects · score 42** — Tier spread: **Diamond 1 · Platinum 5 · Gold 7 · Silver 3**
 
 | Person | Role | Projects | Score |
 |---|---|---:|---:|
@@ -37,7 +37,7 @@ Other collaborators referenced across projects: **Linh** (content, AD91), **Vân
 
 ## 3. Project roster
 
-Scores are per-project weights; `–` = no score yet (internal or incoming). Status codes `D/P/G/S` are defined in [`docs/conventions.md`](./docs/conventions.md) **(meaning pending Tín's confirmation)**.
+Scores are per-project weights; `–` = no score yet (internal or incoming). The Status letter is the **client tier**: **D**iamond · **P**latinum · **G**old · **S**ilver (see §5).
 
 ### Tín — Senior · Solutions Lead — 6 projects · score 19
 | Code | Project | Company | Score | Status | Notes |
@@ -66,8 +66,8 @@ Scores are per-project weights; `–` = no score yet (internal or incoming). Sta
 | HOP139 | [InterContinental Osaka](./projects/HOP139-intercontinental-osaka/) | HOP | 3 | P | support: Daisy |
 | AD111 | [AllyOps](./projects/AD111-allyops/) | AD | 3 | G | |
 | HOP149 | [Holiday Inn Resort Bali Nusa Dua](./projects/HOP149-holiday-inn-resort-bali-nusa-dua/) | HOP | 4 | P | |
-| TBD | [City Backpackers](./projects/city-backpackers/) | HOP | – | G | Mahony Group · incoming |
-| TBD | [Mumma's Hostel Cairns](./projects/mummas-hostel-cairns/) | HOP | – | G | Mahony Group · incoming |
+| HOP173 | [City Backpackers](./projects/HOP173-city-backpackers/) | HOP | – | G | Mahony Group · SEO/GEO Plan done → execution |
+| HOP175 | [Mumma's Hostel Cairns](./projects/HOP175-mummas-hostel-cairns/) | HOP | – | G | Mahony Group · SEO/GEO Plan done → execution |
 
 > Full machine-readable index: [`projects/_INDEX.md`](./projects/_INDEX.md)
 
@@ -86,18 +86,18 @@ Pod                 = 42
 
 Internal projects (`AD0`, `HOP0`) and incoming projects (City Backpackers, Mumma's Hostel Cairns) carry no score yet.
 
-## 5. Status codes
+## 5. Client tiers
 
-Each active project carries one letter. Counts across the pod: **D 1 · P 5 · G 7 · S 3**.
+The Status letter on each project = the **client tier**. Counts across the pod: **D 1 · P 5 · G 7 · S 3**.
 
-| Code | Meaning | Count |
+| Code | Tier | Count |
 |:---:|---|---:|
-| D | _pending Tín's definition_ | 1 |
-| P | _pending Tín's definition_ | 5 |
-| G | _pending Tín's definition_ | 7 |
-| S | _pending Tín's definition_ | 3 |
+| D | Diamond | 1 |
+| P | Platinum | 5 |
+| G | Gold | 7 |
+| S | Silver | 3 |
 
-> **TODO:** Tín to confirm what D / P / G / S stand for, then this table and `docs/conventions.md` get updated.
+Internal projects (`AD0`, `HOP0`) have no tier.
 
 ---
 
@@ -108,7 +108,8 @@ Each active project carries one letter. Counts across the pod: **D 1 · P 5 · G
 ├── README.md                 # This file — master context
 ├── CLAUDE.md                 # Operating rules for AI tools working in this repo
 ├── docs/
-│   └── conventions.md        # Naming, branching, scoring, status & logging conventions
+│   ├── conventions.md        # Naming, branching, scoring, tier & logging conventions
+│   └── seo-geo-pipeline.md   # How Pod D runs a project (P01–P07 + approval gate)
 ├── templates/
 │   ├── project-README.md     # Template for a new project folder
 │   └── prompt-log.md         # Template for a prompt/work log entry
@@ -136,6 +137,12 @@ The authoritative data lives outside this repo and is pulled in / distilled here
 Connectors available to AI tools in this workspace (as of setup): **Google Drive, Docs, Sheets, Slides, Asana, Slack, Gmail, Calendar, Meetings** (plus Canva, Figma, Vercel).
 
 Per-project links (specific Drive folder, Asana project, Slack channel) live in each project's `README.md`.
+
+> **Note on Drive access:** the HOP master folder (link 1) lists one subfolder per HOP project — those links are captured. The AD master folder (link 2, `…1ZFdR9M…`) returned *not found* through the Drive connector during setup, so AD projects' Drive links are marked `_TBD_` pending an access/ID check. The AD per-project Drive folders aren't discoverable by name either (likely restricted sharing).
+
+## 7b. How projects are run (pipeline)
+
+Each client is delivered via the **SEO/GEO pipeline** (stages P01→P07, pivotal **P04f Quick Win**, approval gate **PIC → SEN → AM/PM → client**). Each client also gets its own private repo `talabadao/seo-<slug>`. See **[`docs/seo-geo-pipeline.md`](./docs/seo-geo-pipeline.md)** (source: [artemisconsole/seo-geo-pipeline](https://github.com/artemisconsole/seo-geo-pipeline)).
 
 ---
 

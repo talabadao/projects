@@ -30,18 +30,28 @@ Other names seen in projects: Linh (content), Vân (former PIC), Daisy (support)
 
 > If a project's score changes, update: the project README, `projects/_INDEX.md`, the person's total and the pod total in the root `README.md`.
 
-## 4. Status codes (D / P / G / S) — DEFINITION PENDING
+## 4. Client tiers (the Status letter)
 
-Each active project carries one status letter. Pod counts at setup: **D 1 · P 5 · G 7 · S 3**.
+The Status letter on each project = the **client tier**. Pod counts at setup: **D 1 · P 5 · G 7 · S 3**.
 
-| Code | Meaning |
+| Code | Tier |
 |:---:|---|
-| D | _pending Tín's definition_ |
-| P | _pending Tín's definition_ |
-| G | _pending Tín's definition_ |
-| S | _pending Tín's definition_ |
+| D | Diamond |
+| P | Platinum |
+| G | Gold |
+| S | Silver |
 
-**Do not guess these.** Once Tín defines them, fill this table and the one in `README.md` §5.
+Internal projects (`AD0`, `HOP0`) have no tier. Higher tier = higher-value client (Diamond > Platinum > Gold > Silver).
+
+## 4b. Roles & approval gate
+
+- **PIC (SEO delivery):** runs the pipeline work (Tín, Phương, Mable). Different from the Asana **owner**, which is the **Account Manager / PM** (e.g. Lan Anh, Jenn, Huy/Shaun) who owns the client relationship.
+- **SEN (Senior / Solutions Lead):** reviews/approves — **Tín**.
+- **Approval gate on every deliverable:** `PIC runs → SEN reviews → AM/PM sends to client`. Claude never sends to the client directly. See [`seo-geo-pipeline.md`](./seo-geo-pipeline.md).
+
+## 4c. Per-client delivery repos
+
+Actual delivery work for a client lives in its own private repo `talabadao/seo-<slug>` (from the pipeline template). This hub links to those repos per project; it holds roster, context and prompt-logs, not the full delivery output.
 
 ## 5. Branching & workflow
 

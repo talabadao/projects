@@ -1,35 +1,38 @@
 # HOP0 · Heads On Pillows (internal)
 
-> HOP · PIC: Mable · Score: – · Status: internal
+> Heads On Pillows (HOP) · **Tier: —** · PIC (SEO): Mable · Score: –
 
-## Overview
-_(Short description of the client/brand and the engagement. Pull from Drive/Asana/Slack.)_
-_TBD_
-
-## Key info
 | Field | Value |
 |---|---|
 | Project code | HOP0 |
 | Client / Brand | Heads On Pillows (internal) |
 | Company | Heads On Pillows (HOP) |
-| PIC (owner) | Mable |
+| Tier | — (—) |
 | Score | – |
-| Status | internal |
-| Notes | internal project — no score |
+| PIC (SEO delivery) | Mable |
+| Account Manager (Asana owner) | Huy (Shaun) - SEO Manager |
+| Latest Asana status | Dec 7 |
+| Pipeline stage | Internal |
+| Notes | internal project — no tier/score · Slack channel to confirm |
 
 ## Links
-- Google Drive: _TBD_
-- Asana project: _TBD_
-- Slack channel: _TBD_
-- Other: _TBD_
+- **Asana:** https://app.asana.com/1/1200720378024251/project/1205290169815069
+- **Google Drive:** _TBD / internal_
+- **Slack:** #hop-marketing · workspace `T027KRHMLV6`
+
+## Overview
+_(Client/brand summary — pull from Drive Onboarding + Plan.)_
+_TBD_
 
 ## Scope / Deliverables
-_(What we deliver on this project. Pull from the SOW / Asana.)_
-_TBD_
+Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project-specific scope: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-_(Where things stand and what's next. Keep this fresh.)_
-_TBD_
+Internal
+_Details: TBD — pull latest from Asana status + Masterfile._
+
+## Delivery repo
+Per-pipeline, delivery work may live in a dedicated repo `talabadao/seo-<slug>`. Link: _TBD / none yet._
 
 ## Logs
 See [`logs/`](./logs/) for the chronological history of prompts and work on this project.
