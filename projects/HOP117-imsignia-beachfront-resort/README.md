@@ -9,7 +9,7 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Silver |
 | Score | 2 |
-| **PIC (Pod D roster)** | Phương |
+| **PIC (delivery)** | Phương |
 | Service PIC (Asana) | Phương - SEO |
 | Account Manager (AM) | — (blank in Asana) |
 | Supervisor (SEN) | Tin, Hannah - SEO |
@@ -24,7 +24,7 @@
 - **Slack:** #imsignia-beachfront-resort · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

@@ -11,6 +11,11 @@
 
 > Don't ingest every project folder or every doc. One router + one project README is enough to start.
 
+**Installed now** (in [`../.claude/skills/`](../.claude/skills/), auto-available when this repo is attached in Claude Code):
+- **`seo-outline`** — keyword research (SERP API) → search-intent → structured outline. Does *not* write the article.
+- **`seo-article-writer`** — turns an outline + the brand guideline into a finished, SEO/GEO-optimized article (`.md` with SEO frontmatter).
+- Brand guideline per project: `projects/<CODE>-<slug>/brand/brand-guidelines.md` (both skills read it first). More skills (GTM, audit, UI/UX…) to come.
+
 ## Task → skill → inputs
 
 | If the request is… | Skill (from the `seo-<slug>` repo / pipeline) | Fetch only these |

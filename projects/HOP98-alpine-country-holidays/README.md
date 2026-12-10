@@ -9,7 +9,7 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Silver |
 | Score | 2 |
-| **PIC (Pod D roster)** | Tín |
+| **PIC (delivery)** | Tín |
 | Service PIC (Asana) | Tin - SEO |
 | Account Manager (AM) | An Phan - AM |
 | Supervisor (SEN) | Tin - SEO (Main PIC) |
@@ -24,12 +24,12 @@
 - **Slack:** #alpine-country-holidays · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** [`./brand/brand-guidelines.md`](./brand/brand-guidelines.md) ✅
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+Boutique holiday-rental & property-management agency in **Jindabyne, NSW Snowy Mountains** (trading entity Snow Escape Holidays). Handpicked self-contained homes across Jindabyne, Thredbo & Lake Crackenback; **year-round** (winter ski + summer lake). Direct-booking focus, backed by *The Alpine Assurance*. Voice: warm, local, trusted, Australian/UK English.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

@@ -9,7 +9,7 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Platinum |
 | Score | 3 |
-| **PIC (Pod D roster)** | Mable |
+| **PIC (delivery)** | Mable |
 | Service PIC (Asana) | Mable Tran - SEO |
 | Account Manager (AM) | Nicole - Regional Account Manager |
 | Supervisor (SEN) | Nuong Le - SEO |
@@ -24,7 +24,7 @@
 - **Slack:** #intercontinental-osaka · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

@@ -17,7 +17,10 @@
 /docs/                          @TIN-GITHUB-USERNAME
 /templates/                     @TIN-GITHUB-USERNAME
 /.github/                       @TIN-GITHUB-USERNAME
+/.claude/                        @TIN-GITHUB-USERNAME
 /projects/_INDEX.md             @TIN-GITHUB-USERNAME
+# Brand guidelines are reference inputs — owned (members shouldn't change brand rules).
+/projects/**/brand/             @TIN-GITHUB-USERNAME
 # Each project's README (context header) is owned too.
 /projects/**/README.md          @TIN-GITHUB-USERNAME
 

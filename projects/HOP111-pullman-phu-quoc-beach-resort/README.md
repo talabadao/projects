@@ -9,7 +9,7 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Platinum |
 | Score | 3 |
-| **PIC (Pod D roster)** | Tín |
+| **PIC (delivery)** | Tín |
 | Service PIC (Asana) | Tin - SEO |
 | Account Manager (AM) | Theo - PM |
 | Supervisor (SEN) | Huy (Shaun), Tin - SEO |
@@ -24,12 +24,12 @@
 - **Slack:** #pullman-phu-quoc-seogeo · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** [`./brand/brand-guidelines.md`](./brand/brand-guidelines.md) ✅
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+Pullman's flagship **5-star beachfront resort** (Accor) on Bai Truong / Long Beach, Phu Quoc — 331 rooms/suites/villas, 6 F&B concepts, spa & fitness, MICE + weddings. Design-led, social, contemporary. Segments: international leisure, families, bleisure, MICE, weddings. Voice: energetic, contemporary, sophisticated, welcoming.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

@@ -9,10 +9,10 @@
 | Company / Division | Artemis Digital (AD) |
 | Tier | Gold |
 | Score | 3 |
-| **PIC (Pod D roster)** | Mable |
-| Service PIC (Asana) | Tin - SEO ⚠️ **differs from roster PIC — confirm** |
+| **PIC (delivery)** | Mable |
+| Service PIC (Asana) | Tin - SEO _(Asana Service PIC = Tin = his **Supervisor** role; **Mable is the delivery PIC** — confirmed by Tín)_ |
 | Account Manager (AM) | Nicole - Regional Account Manager |
-| Supervisor (SEN) | — |
+| Supervisor (SEN) | Tin - SEO |
 | Health · Review | Healthy · IMPROVING |
 | Update cadence | Bi-weekly |
 | Start → End | 2026-02-01 → 2027-01-31 |
@@ -20,11 +20,11 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1212975361116485
-- **Google Drive:** _TBD — folder not accessible to the Drive connector; grant access (see repo README §7)_
+- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
 - **Slack:** #allyops-seo · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

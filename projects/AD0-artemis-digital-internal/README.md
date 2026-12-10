@@ -9,7 +9,7 @@
 | Company / Division | Artemis Digital (AD) |
 | Tier | Internal (Asana: Diamond) |
 | Score | – |
-| **PIC (Pod D roster)** | Mable |
+| **PIC (delivery)** | Mable |
 | Service PIC (Asana) | Mable Tran - SEO |
 | Account Manager (AM) | Samuel Walter |
 | Supervisor (SEN) | — |
@@ -20,11 +20,11 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1210623404522152
-- **Google Drive:** _TBD — folder not accessible to the Drive connector; grant access (see repo README §7)_
+- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
 - **Slack:** #artemis-marketing · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

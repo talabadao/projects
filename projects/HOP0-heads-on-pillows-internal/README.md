@@ -9,7 +9,7 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Internal (Asana: Diamond) |
 | Score | – |
-| **PIC (Pod D roster)** | Mable |
+| **PIC (delivery)** | Mable |
 | Service PIC (Asana) | Mable Tran - SEO |
 | Account Manager (AM) | Samuel Walter, Ngan - Marketing Manager |
 | Supervisor (SEN) | Huy (Shaun) (Main PIC) |
@@ -20,11 +20,11 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1205290169815069
-- **Google Drive:** _TBD — folder not accessible to the Drive connector; grant access (see repo README §7)_
+- **Google Drive:** _TBD / internal_
 - **Slack:** #hop-marketing · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

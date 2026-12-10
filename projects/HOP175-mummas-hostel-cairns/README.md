@@ -9,10 +9,10 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Gold |
 | Score | – |
-| **PIC (Pod D roster)** | Mable |
-| Service PIC (Asana) | Tin - SEO ⚠️ **differs from roster PIC — confirm** |
+| **PIC (delivery)** | Mable |
+| Service PIC (Asana) | Tin - SEO _(Asana Service PIC = Tin = his **Supervisor** role; **Mable is the delivery PIC** — confirmed by Tín)_ |
 | Account Manager (AM) | Maya Tran - AM |
-| Supervisor (SEN) | — |
+| Supervisor (SEN) | Tin - SEO |
 | Health · Review | — · New |
 | Update cadence | — |
 | Start → End | 2026-11-01 → — |
@@ -24,7 +24,7 @@
 - **Slack:** #mumma-hostel-cairns · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

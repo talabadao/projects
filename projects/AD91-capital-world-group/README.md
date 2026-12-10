@@ -9,7 +9,7 @@
 | Company / Division | Artemis Digital (AD) |
 | Tier | Diamond |
 | Score | 4 |
-| **PIC (Pod D roster)** | Tín |
+| **PIC (delivery)** | Tín |
 | Service PIC (Asana) | Tin - SEO |
 | Account Manager (AM) | Jenn - Senior Project Manager |
 | Supervisor (SEN) | — |
@@ -20,16 +20,16 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1210645053578944
-- **Google Drive:** _TBD — folder not accessible to the Drive connector; grant access (see repo README §7)_
+- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
 - **Slack:** #capital-world-group · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** [`./brand/brand-guidelines.md`](./brand/brand-guidelines.md) ✅
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+Family-owned (since 1967) vertically-integrated **womenswear OEM/ODM manufacturer** with its own Vietnam factories (Kiara Garments — Nam Dinh; HP Vina — Thanh Hoa). B2B: sells womenswear production to global fashion brands/retailers (MOQ 5,000 pcs/style). Tagline *"Making Fashion Better."* Audit-ready compliance (Higg FEM, amfori BSCI, SLCP). Voice: straightforward, spec-led, fashion-literate, no superlatives.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

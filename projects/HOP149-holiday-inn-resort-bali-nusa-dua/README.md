@@ -9,10 +9,10 @@
 | Company / Division | Heads On Pillows (HOP) |
 | Tier | Platinum |
 | Score | 4 |
-| **PIC (Pod D roster)** | Mable |
-| Service PIC (Asana) | Tin - SEO ⚠️ **differs from roster PIC — confirm** |
+| **PIC (delivery)** | Mable |
+| Service PIC (Asana) | Tin - SEO _(Asana Service PIC = Tin = his **Supervisor** role; **Mable is the delivery PIC** — confirmed by Tín)_ |
 | Account Manager (AM) | — (blank in Asana) |
-| Supervisor (SEN) | — |
+| Supervisor (SEN) | Tin - SEO |
 | Health · Review | — · NEED ATTENTION |
 | Update cadence | Weekly |
 | Start → End | 2026-08-01 → 2027-01-31 |
@@ -24,7 +24,7 @@
 - **Slack:** #holiday-inn-resort-bali-nusa-dua · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
-- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 

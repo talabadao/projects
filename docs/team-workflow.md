@@ -42,20 +42,44 @@ When a member's Claude finishes a task, it:
 
 ## Setup checklist for Tín (one-time, in the GitHub UI)
 
-> These are repo **settings** — they can't be set through the Claude connector, so Tín does them once.
+> These are repo **settings** — they can't be set through the Claude connector, so Tín does them once. All paths below start at **github.com/talabadao/projects**.
 
-1. **Default branch → `main`**: Settings → General → Default branch → switch to `main`.
-2. **Fill CODEOWNERS**: edit `.github/CODEOWNERS`, replace `@TIN-GITHUB-USERNAME` with Tín's GitHub handle (or a `@talabadao/leads` team).
-3. **Add members**: Settings → Collaborators and teams → add Phương, Mable, … with the **Write** role.
-4. **Protect `main`**: Settings → Rules → **Rulesets** → New branch ruleset (or Settings → Branches → Add rule):
-   - Target branch: `main`
-   - ✅ Require a pull request before merging → ✅ Require review from Code Owners (Required approvals: 1)
-   - ✅ Block force pushes · ✅ Restrict deletions
-   - Bypass list: **Tín only**
-5. **Enable auto-merge** (Settings → General → Pull Requests → Allow auto-merge) so log-only PRs merge themselves once checks pass.
-6. Keep every member at **Write** (never Admin) so none can change these protections.
+### ✅ Step 1 — Default branch → `main` *(done)*
+Settings → General → *Default branch* → pencil/switch icon → choose **`main`** → Update.
 
-### Optional — stricter "logs-only" lock for members
-If you want members to be *unable* to even propose changes to core files (not just blocked at merge), add a **ruleset** on `main` with a **"Restrict file paths"** rule that blocks paths like `README.md`, `CLAUDE.md`, `docs/**`, `templates/**`, `projects/**/README.md`, `projects/_INDEX.md` for everyone except Tín (bypass). Members then can only ever touch `**/logs/**`.
+### Step 2 — Put Tín's handle in CODEOWNERS
+Edit [`.github/CODEOWNERS`](../.github/CODEOWNERS) (pencil icon on GitHub) → replace every **`@TIN-GITHUB-USERNAME`** with your real GitHub username (e.g. `@tinlehoang`) or a team (`@talabadao/leads`). Commit to `main`. Check the handle is exact — a wrong handle silently disables the review requirement.
+
+### Step 3 — Add team members with the **Write** role
+Settings → **Collaborators and teams** → *Add people* → add Phương, Mable, … → role **Write**.
+- **Write** = can push to their own branches + open PRs, but **cannot** push to a protected branch or change settings.
+- Never give a member **Maintain** or **Admin** (those can edit/disable the protection).
+
+### Step 4 — Protect `main` (the core lock)
+Settings → **Rules → Rulesets** → *New ruleset* → *New branch ruleset*:
+1. **Ruleset name:** `protect-main` · **Enforcement status:** **Active**.
+2. **Target branches:** *Add target* → *Include default branch* (that's `main`).
+3. Tick these rules:
+   - ✅ **Restrict deletions**
+   - ✅ **Block force pushes**
+   - ✅ **Require a pull request before merging**
+     - *Required approvals:* **1**
+     - ✅ **Require review from Code Owners** ← this is what makes core-file PRs need Tín.
+     - ✅ *Dismiss stale approvals when new commits are pushed* (recommended)
+4. **Bypass list:** *Add bypass* → add **Tín** (your user, or the `leads` team) → so you can merge/hotfix directly.
+5. **Create**.
+
+> Result: nobody can push to `main` directly. A PR that changes a **core file** needs Tín's approval (CODEOWNERS). A PR that changes **only `logs/`** needs no approval → it can auto-merge (Step 5).
+
+### Step 5 — Let log PRs merge themselves
+Settings → **General → Pull Requests** → ✅ **Allow auto-merge**.
+Then a member's log PR (touching only `logs/`) can be set to auto-merge and lands on `main` once checks pass — you just watch `main`.
+
+### Step 6 — Double-check the lock
+- Members at **Write** only (Step 3). · Ruleset **Active** (Step 4). · CODEOWNERS handle correct (Step 2).
+- Test: on a member account, try to edit `README.md` on `main` → GitHub should block it and require a PR + your review.
+
+### Optional — hardest lock (members can touch *only* logs)
+If you want members to be unable even to **propose** core-file changes, add a second ruleset on `main` with the **"Restrict file paths"** rule (Rulesets support this): restricted paths `README.md`, `CLAUDE.md`, `docs/**`, `templates/**`, `.claude/**`, `projects/**/README.md`, `projects/**/brand/**`, `projects/_INDEX.md`; **Bypass:** Tín only. Members can then commit only under `**/logs/**`.
 
 _Last updated: 2026-12-10._

@@ -39,7 +39,7 @@ Other collaborators referenced across projects: **Linh** (content, AD91), **Vân
 
 Scores are per-project weights; `–` = no score yet (internal or incoming). The Status letter is the **client tier**: **D**iamond · **P**latinum · **G**old · **S**ilver (see §5). The **AM** in each project README is the Asana *AM* field (not the project "owner").
 
-> ⚠️ **PIC to reconcile:** Asana *Service PIC* = **Tin** for **AD108, AD111, HOP149, HOP173, HOP175**, but this roster lists them under **Mable**. Kept as roster (Mable) + flagged in each project README — Tín to confirm who actually delivers.
+> ✅ **PIC resolved:** for **AD108, AD111, HOP149, HOP173, HOP175**, **Mable is the delivery PIC** and **Tín is the Supervisor** (Asana's *Service PIC = Tin* reflects that supervisory role). Confirmed by Tín.
 
 ### Tín — Senior · Solutions Lead — 7 projects · score 19 _(AD126 new, unscored)_
 | Code | Project | Company | Score | Tier | Notes |
@@ -146,7 +146,7 @@ Connectors available to AI tools in this workspace (as of setup): **Google Drive
 
 Per-project links (specific Drive folder, Asana project, Slack channel) live in each project's `README.md`.
 
-> **Note on Drive access (action needed):** HOP per-project folders are captured. For AD, only **AD120** opened (and view-only) — it's shared "anyone-with-link"; the other AD folders are **invisible** to the connected Google Drive account, which means that account is **not a member of the `artemisdigital.com` domain**. To fix: in **claude.ai → Settings → Connectors → Google Drive**, check which Google account is connected, then **share the AD project folders with it (Editor)** or reconnect Drive as a `@artemisdigital.com` account. Until then AD Drive links stay `_TBD_`.
+> **Note on Drive access (still open):** HOP per-project folders are captured. The AD project folders are still **not reachable** via the Drive connector even after reconnecting a new Google account (the 6 folder IDs return *not found*, and name search finds nothing). Likely the specific folders aren't shared with the connected account, or the folder IDs are stale. Action: share those AD folders with the connected account (Editor), or send fresh folder links. Brand guidelines are instead stored **in-repo** per project (see below), so this no longer blocks content work.
 
 ## 7b. How projects are run (pipeline)
 
@@ -170,5 +170,9 @@ This hub is shared with the team. **Members can log their work but cannot change
 To keep token use low, Claude follows a **router** instead of reading the whole repo: identify the project → open only its `README.md` → fetch only the inputs the task needs → do the work as drafts → log it.
 
 → **[`docs/task-router.md`](./docs/task-router.md)** (task → skill → inputs). Example: *"write Dec content for WeWine"* → open `AD113-wewine/README.md` → grab WeWine brand guideline + Content Plan → `/outline` + `/write` → log.
+
+**Where the pieces live:**
+- **Skills** (auto-available when this repo is attached in Claude Code): [`.claude/skills/`](./.claude/skills/) — currently `seo-outline` (research + outline) and `seo-article-writer` (draft the article). More will be added over time.
+- **Brand guidelines**: `projects/<CODE>-<slug>/brand/brand-guidelines.md` (added so far: AD91, HOP98, HOP111). The content skills read this for voice, audience, linking & off-limit rules.
 
 _Last updated: 2026-12-10 · v2 (enrichment + team mechanism)._
