@@ -75,3 +75,22 @@
 - (AD) agency masterfile: `1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw`
 - WeWine Content Playbook `1UiLj960vEnKa33eV3dPLqkItGd69qZQjC7yZpliJ4_g`; WeWine Onboarding `1vKQ4ZzO5m7Fv5EKQ11Y2__4THRnKQkqxk_KfS4Ot4W8`
 - APS Cambodia SEO//GEO folder `1oDzo3nqKrTO7YzflNkTC59FR2RTshFp7`; AllyOps SEO//GEO 2026 folder `1DNkKCO58lIej3CZqtyHxy1E6eV3B2dW1`
+
+---
+
+## Follow-up 3 (same day) — AD Overviews, Slack context, cloned Masterfiles
+
+Pulled real Overviews for AD113 WeWine, AD108 APS Cambodia, AD111 AllyOps, AD23 K Partners,
+AD126 Port Royal, HOP173 City Backpackers, HOP175 Mumma's, HOP145 Jackalope (from Onboarding + Slack).
+
+Slack read for context: #k-partners, #aps-cambodia, #port-royal.
+- K Partners (AD23): branding + website rebuild; status flipped to On-hold (client rebrand elsewhere).
+- APS Cambodia (AD108): Phnom Penh real estate; status flipped to At-risk (budget review); GTM drop-outs noted.
+- Port Royal (AD126): new SEO/GEO client; status to onboarding/kickoff.
+
+Cloned Masterfiles via copy_file from each project's SEO/GEO Plan:
+- City Backpackers -> 1DI28mf6iH_CD7J-Jpyvwa6WzbvUYdXTX1cs4W7jTv4Y
+- Mumma's Hostel Cairns -> 1BSfRMmYrcSBT1hxKXe6zP_08e-Qg0qUb4f0jMAYAytw
+- Jackalope already had one (1vRje3gKLehLspr2NKvANFaPc8IWpfh5VFdit-7Vm1w8); Port Royal has no Plan yet.
+
+Added SEO/GEO key-input links (excluded Creative/Ads/PPC). CODEOWNERS @talabadao confirmed (Tin's personal user).

@@ -26,17 +26,19 @@
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** [SEO//GEO MasterFile - APS Cambodia](https://docs.google.com/spreadsheets/d/1lLz6XYREKXQB8GnpHG8XlQFriVi1X2BBmwUeHyJ5A3E/edit) (`1lLz6XYREKXQB8GnpHG8XlQFriVi1X2BBmwUeHyJ5A3E`)
+- **Onboarding (SEO/PPC):** [APS Cambodia | On-Boarding Questions](https://docs.google.com/spreadsheets/d/1bgPrdEPxMICP4NPN7h7dMDwXllqfEwCkKyzboIzFvHM/edit) (`1bgPrdEPxMICP4NPN7h7dMDwXllqfEwCkKyzboIzFvHM`)
+- **Search terms (SEO):** [APS - Cambodia Search terms](https://docs.google.com/spreadsheets/d/1-70BTi0Lx0alROsJh3net08dhFDMO2JAa9k6XAvqGGA/edit) (`1-70BTi0Lx0alROsJh3net08dhFDMO2JAa9k6XAvqGGA`)
+- **SEO//GEO folder:** [SEO//GEO](https://drive.google.com/drive/folders/1oDzo3nqKrTO7YzflNkTC59FR2RTshFp7) (`1oDzo3nqKrTO7YzflNkTC59FR2RTshFp7`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+APS Cambodia is a **Phnom Penh real-estate agency** (residential, office/industrial and retail) — rent & sale of apartments, condos, houses/villas and offices. Engagement is **SEO/GEO + Google Ads**. Priority keyword themes (by search volume + commercial intent + GA4 conversions): Phnom Penh real-estate head terms (~1,600/mo, GEO anchor), Apartment & Condo for Rent (#1 converting page), House/Villa for Sale (#2), Apartment & Condo for Sale, Office for Rent. **At-risk:** the client is reviewing ROI and pushing to cut budget toward ~USD 1,000/mo (SEO-only vs Ads-only vs blended options under discussion). Recurring issue: the GTM tag is repeatedly dropped after the client's AWS/PHP migrations, affecting tracking. Team: Potter (AM), Tin (SEO/Service PIC), Hương (Ads).
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+⚠️ **At-risk — budget review.** Client is cutting toward ~USD 1,000/mo and weighing options: SEO/GEO-only (narrow to 3–5 core keyword themes), Ads-only, or blended SEO+Ads (Slack, Nov–Dec 2026). Recurring GTM tracking drop-outs after the client's AWS/PHP migrations. Next steps: finalise the reduced-scope keyword plan with the client, keep GTM/tracking stable, continue monthly executive reporting.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

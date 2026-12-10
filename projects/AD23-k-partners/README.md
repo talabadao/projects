@@ -29,14 +29,13 @@
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+The K Partners engagement is primarily **branding + website rebuild** (website quoted at ~AUD 11,000 with a package discount), not a pure SEO retainer. **On hold on the client side:** K Partners has decided to engage another agency for the rebrand and will come back for the website rebuild once the rebrand is complete. No SEO/GEO Masterfile exists (the Drive folder is effectively empty) and SEO scope is minimal/paused. Account: An / Lan Anh; delivery via Justin / June Do. Revisit when the client resumes the website work.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-Active — ongoing delivery (P05–P06)
-_Details: TBD — latest in Asana + Masterfile._
+⏸️ **On hold (client side).** K Partners is doing its rebrand with another agency and will return for the website rebuild once the rebrand is complete (Slack, early Dec 2026). No active SEO/GEO delivery; Drive folder effectively empty. Next step: re-engage on the website scope when the client resumes.
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

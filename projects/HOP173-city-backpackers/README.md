@@ -25,11 +25,13 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — not found by name; check the project's Drive folder (new projects may use the SEO/GEO Plan sheet until a Masterfile is created)._
+- **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Masterfile - City Backpackers HQ](https://docs.google.com/spreadsheets/d/1DI28mf6iH_CD7J-Jpyvwa6WzbvUYdXTX1cs4W7jTv4Y/edit) (`1DI28mf6iH_CD7J-Jpyvwa6WzbvUYdXTX1cs4W7jTv4Y`) _(cloned from the SEO/GEO Plan, 2026-12-10)_
+- **SEO//GEO Plan:** [SEO//GEO Plan - City Backpackers HQ](https://docs.google.com/spreadsheets/d/1NLYMsd0LWuKWbfWh8qKjpxrqy780RS6dPD8o0raBfsM/edit) (`1NLYMsd0LWuKWbfWh8qKjpxrqy780RS6dPD8o0raBfsM`)
+- **Onboarding (SEO/GEO):** [City Backpackers | On-Boarding Questions](https://docs.google.com/spreadsheets/d/1NIYmRVlv7ugoQcsi1b_xGBGI7gVBgHc2dZhNqhRuk3A/edit) (`1NIYmRVlv7ugoQcsi1b_xGBGI7gVBgHc2dZhNqhRuk3A`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+City Backpackers ('City Backpackers HQ') is a **backpacker hostel** brand (Mahony Group, Australia). Engagement is **SEO/GEO** (Heads On Pillows). The SEO/GEO Plan is complete; a Masterfile has now been cloned from that Plan for ongoing content tracking. Audience: budget / independent travellers, local and international. PIC: Mable (delivery); Supervisor: Tín; AM: Maya Tran.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

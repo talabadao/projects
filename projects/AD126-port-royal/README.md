@@ -30,14 +30,13 @@
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+Port Royal is a new **SEO/GEO** client (accommodation / hospitality) — contract start **1 December 2026**, 6-month term, **USD 1,000/mo**. SOW: 1 AI tracking, 1 language, 1 market; a full technical SEO + GEO audit (site speed, Core Web Vitals, indexation, structured data, internal linking, AI-crawlability & answer-block optimisation); monthly reporting with fortnightly check-ins; a strategy workshop; and a live performance dashboard (SERP, traffic, conversion, AI-traffic). AM: Mint / Lan Anh (Jr AM). Onboarding form received; the SEO/GEO Plan & Masterfile are not yet created.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
-New — onboarding / plan (P01–P04)
-_Details: TBD — latest in Asana + Masterfile._
+🆕 **Onboarding / kick-off.** Contract live from 1 Dec 2026 (6 months, USD 1,000/mo). Onboarding form received; next steps per pipeline P01–P04: technical + GEO audit, keyword/plan build, then create the SEO/GEO Plan & Masterfile (not yet created).
 
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

@@ -25,11 +25,13 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — not found by name; check the project's Drive folder (new projects may use the SEO/GEO Plan sheet until a Masterfile is created)._
+- **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Masterfile - Mumma's Hostel Cairns](https://docs.google.com/spreadsheets/d/1BSfRMmYrcSBT1hxKXe6zP_08e-Qg0qUb4f0jMAYAytw/edit) (`1BSfRMmYrcSBT1hxKXe6zP_08e-Qg0qUb4f0jMAYAytw`) _(cloned from the SEO/GEO Plan, 2026-12-10)_
+- **SEO//GEO Plan:** [SEO//GEO Plan - Mumma's Hostel Cairns](https://docs.google.com/spreadsheets/d/1sTXzXu85NJmGN-ASHBc6xrx3Mch6-rx2f8IiZhXYO2g/edit) (`1sTXzXu85NJmGN-ASHBc6xrx3Mch6-rx2f8IiZhXYO2g`)
+- **Onboarding (SEO/GEO):** [Mumma's Hostel Cairns | On-Boarding Questions](https://docs.google.com/spreadsheets/d/18Y7Fe5z2EjEuxOJ8awGbgv9O0DZfpeSi0hkUmOmIcB0/edit) (`18Y7Fe5z2EjEuxOJ8awGbgv9O0DZfpeSi0hkUmOmIcB0`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+Mumma's Hostel Cairns is a **backpacker hostel in Cairns, QLD** (Mahony Group, Australia). Engagement is **SEO/GEO** (Heads On Pillows). The SEO/GEO Plan is complete; a Masterfile has now been cloned from that Plan for content tracking. Audience: budget / backpacker travellers to Cairns and the Great Barrier Reef region. PIC: Mable (delivery); Supervisor: Tín; AM: Maya Tran.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

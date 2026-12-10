@@ -25,11 +25,13 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — not found by name; check the project's Drive folder (new projects may use the SEO/GEO Plan sheet until a Masterfile is created)._
+- **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Master File - Jackalope Hotel](https://docs.google.com/spreadsheets/d/1vRje3gKLehLspr2NKvANFaPc8IWpfh5VFdit-7Vm1w8/edit) (`1vRje3gKLehLspr2NKvANFaPc8IWpfh5VFdit-7Vm1w8`)
+- **Content Guidelines:** [Jackalope Hotel: Content Guidelines](https://docs.google.com/spreadsheets/d/1UPGieYfHRAYrx3g26EjK7_Go20lf6LppczCso2pjOdE/edit) (`1UPGieYfHRAYrx3g26EjK7_Go20lf6LppczCso2pjOdE`)
+- **GBP Plan:** [GBP Plan - Jackalope Hotel](https://docs.google.com/spreadsheets/d/19S4Xascd045ftCz3uDY0fbj4wWv74s4bi0G1bcJY1Hs/edit) (`19S4Xascd045ftCz3uDY0fbj4wWv74s4bi0G1bcJY1Hs`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+Jackalope Hotel is a luxury, design-led boutique hotel on the **Mornington Peninsula (Victoria, Australia)**, known for its art, architecture and vineyard setting. Engagement is **SEO/GEO + GBP** (Heads On Pillows). It has a full SEO//GEO Master File, a Content Guidelines sheet and a GBP (Google Business Profile) Plan. PIC: Tín; AM: Nicole; Supervisor: Nuong Le.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

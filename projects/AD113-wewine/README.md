@@ -26,10 +26,12 @@
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Masterfile - WeWine](https://docs.google.com/spreadsheets/d/17RLmhFXQ5CyR1NrEJP4RxbHhy0D7Vt7RDZNmE4uKQPA/edit) (`17RLmhFXQ5CyR1NrEJP4RxbHhy0D7Vt7RDZNmE4uKQPA`)
+- **Content Playbook (SEO):** [WeWine - Content Playbook](https://docs.google.com/spreadsheets/d/1UiLj960vEnKa33eV3dPLqkItGd69qZQjC7yZpliJ4_g/edit) (`1UiLj960vEnKa33eV3dPLqkItGd69qZQjC7yZpliJ4_g`)
+- **Onboarding (SEO/GEO):** [WeWine On-boarding Form](https://docs.google.com/spreadsheets/d/1vKQ4ZzO5m7Fv5EKQ11Y2__4THRnKQkqxk_KfS4Ot4W8/edit) (`1vKQ4ZzO5m7Fv5EKQ11Y2__4THRnKQkqxk_KfS4Ot4W8`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+WeWine is the retail wine arm of **Công ty TNHH Đa Lộc** — an importer/distributor holding exclusive Vietnam distribution rights for international wine brands (2,000+ SKUs from ~80 wineries across 10 countries). The model is ~85% B2B (HoReCa & off-trade) with a growing 10–15% retail (in-store + online, peaking at Tết). Target: Vietnamese adults 25–55, higher income, in major cities (HCMC, Hà Nội, Quảng Ninh, Hải Phòng, Đà Nẵng, Hội An, Nha Trang, Phú Quốc). SEO/GEO goal: grow organic visibility/traffic to expand online retail, pushing 3 hero wines (Le Grand Noir Les Réserves Red; Castillo de Monseran '30 Year Old Vines' Garnacha; Due Palme Selvarossa Salice Salentino Riserva) alongside general wine terms. Experts are credited at wewine.vn/chuyen-gia. Competitors: winecellar.vn, vangthienlinh.vn, redapron.vn.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._

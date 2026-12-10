@@ -26,10 +26,12 @@
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
 - **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Masterfile 2026 - AllyOps](https://docs.google.com/spreadsheets/d/1M1CNvqoY-7a3HC-34jesjBfVAFUktXXmjUZmoVYggYc/edit) (`1M1CNvqoY-7a3HC-34jesjBfVAFUktXXmjUZmoVYggYc`)
+- **Website rebuild onboarding:** [AllyOps | Website On-Boarding Questions](https://docs.google.com/spreadsheets/d/18DMazFeQ2-_NzhkshZJOkUqrlyi-ntWnB_251K_7fdc/edit) (`18DMazFeQ2-_NzhkshZJOkUqrlyi-ntWnB_251K_7fdc`)
+- **SEO//GEO 2026 folder:** [SEO//GEO 2026](https://drive.google.com/drive/folders/1DNkKCO58lIej3CZqtyHxy1E6eV3B2dW1) (`1DNkKCO58lIej3CZqtyHxy1E6eV3B2dW1`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_TBD — pull from Drive Onboarding + Plan._
+AllyOps is a **boutique outsourcing / BPO partner for startups & SMEs**, running a hybrid (remote + Cebu office) team. Services: Customer Support, Virtual Assistants, Community Management, Content Moderation, Game Support, and 'Build Your Own Team'; strongest in **Gaming** and **SaaS/Tech**. Positioning: a human-first alternative to large BPOs, freelancers or in-house hiring. Scope is **SEO/GEO plus a website rebuild** — migrating Wix → custom WordPress (new sitemap, clearer services/pricing, trust & security, knowledge hub). Brand identity is by The Backbone (playful yet sophisticated; Russian Violet). The SEO team supports sitemap/page-structure planning and content optimisation during the rebuild.
 
 ## Scope / Deliverables
 Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
