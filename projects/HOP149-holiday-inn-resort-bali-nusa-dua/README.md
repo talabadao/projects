@@ -47,5 +47,20 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Constraints (IHG-owned):** client manages only balinusadua.holidayinnresorts.com; IHG owns the main site + GBP and doesn't allow agency GTM on the booking engine → flag attribution gaps in reports. Cyber Sale pop-up handled on-site (dates to match the offer page).
 - **Reporting:** Nov report + **executive report (1 Aug → 30 Nov)** due **22 Dec** for the renewal discussion.
 
+## December 2026 tasks (from Masterfile "3. Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. SEO/GEO scope only. Status letters are the sheet's own; drafts are **pending Tín's review** — Claude never sends to client._
+
+**New Velocity articles — December (status: Not started):**
+1. **Best Wedding Venues in Nusa Dua, Bali** — KW: _wedding venue in nusa dua; nusa dua wedding venues_ · supports Wedding landing page.
+2. **Compare Wedding Package of Holiday Inn Resort Bali Nusa Dua** — KW: _nusa dua wedding package; wedding nusa dua_ · compare the 4 packages/settings (beachfront, poolside garden, Nudi upper lounge; up to 100 pax); no rain-plan claims.
+3. **Best Restaurant in Nusa Dua, Bali** — KW: _best restaurants nusa dua; restaurant in nusa dua_ · feature Pasar Market Café; don't imply Nudi is open.
+4. **Best Bar in Nusa Dua, Bali** — KW: _best bar in nusa dua_ · feature Duke's Pool Bar & Lounge.
+
+**Carryover from Nov (status: Draft — finish + publish):** Lunar New Year in Bali 2027; Christmas in Bali 2026; Best Meeting Room in Bali; Best Business Resort in Nusa Dua. ⚠ Per Slack, re-angle Meeting Room → **seaside weddings** and Best Business Resort → **family / Breakfast-On-Us** (property is family, not MICE).
+
+**Infrastructure pages still "Not started" (on-site optimise/new):** Homepage, Award hub, Room hub, Family hub, Dining hub + Pasar/Duke's, Wedding hub, Event hub, Destination hub.
+
+**Reporting:** Nov report + **executive report (1 Aug → 30 Nov) due 22 Dec** for the renewal discussion.
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

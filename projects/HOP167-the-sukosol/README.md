@@ -46,5 +46,18 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Technical:** PHP upgraded (was 8.1, vuln); **switched Yoast → Rank Math** (free redirects); GSC historical-data / wrong-address issue being resolved.
 - **⚠ Security:** **malware found on thesukosol.com** (fake plugins — "Forge Bridge", "Helix Plugin", etc. — stealing admin creds, hidden admin accounts) active since ~late Aug; AD Dev team cleaned it up at no extra cost (goodwill). Upsell openings: agency-managed hosting + a new website in 2027.
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. SEO/GEO scope only. EN+TH (TH needs a native copywriter). All drafts **pending review** — Claude never sends to client._
+
+**New / revamp Velocity articles — Dec 2026 (status: Draft):**
+1. **5+ Recommended Family Hotels in Bangkok City** — KW: _best family hotels around bangkok city_ (New).
+2. **Hotel Near Phaya Thai BTS & Airport Rail Link: A Guide From The Sukosol** — KW: _hotels near phaya thai bts_ (**Revamp**) · leans on the BTS+ARL convenience angle.
+3. **Best Time to Visit Bangkok in 2027: The Sukosol's Guide** — KW: _best time to visit bangkok_ (New).
+4. **7+ Must-Visit Famous Streets in Bangkok: A Local Guide From The Sukosol** — KW: _famous street in bangkok_ (New).
+
+**Infrastructure — Dec 2026 (Optimize):** The Sukosol **Arabic** page (remove/redirect → new AR homepage linked to EN); The Sukosol **Russian** page (same for RU); **Experience** hub + subpages (Hotel Facilities, Local Area Guide, Bangkok Shopping Guide) — fix multi-language inconsistency, single-H1, update info.
+
+**Carryover from Nov (publish/index):** hotel near Central World; Things to Do in Bangkok by BTS (revamp); Vijit Chao Phraya 2026; Christmas in Bangkok 2026. Plus Nov on-site optimise batch (Homepage, Rooms & Suites, Dining + Dining Deals, Gallery, Meeting, Wedding + Reviews, Lotus Spa).
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

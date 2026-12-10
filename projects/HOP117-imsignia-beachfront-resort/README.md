@@ -45,5 +45,18 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Dec content:** family resort (splash pool / Kids' Cove), Puka beach guide, **Oceanarium guide** (blocked — needs client detail on add-ons/day-pass, mermaid show, fur-seal & stingray encounters, snorkelling/scuba, fish spa, petting zone, aviary), Boracay day pass, Manila→Boracay travel.
 - _Note: visible-AI reels and media-asset quality are SMM/Ads concerns, handled by the creative/PPC pods._
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. SEO/GEO scope only. All drafts are **pending Tín's review** — Claude never sends to client._
+
+**New articles — Dec 2026 (status: Draft · draft before 15th, publish before 20th):**
+1. **Boracay Family Resort Guide: A Holiday Built for Every Age** — KW: _boracay family resort_ (Accommodation) · splash pool / Kids' Cove / family rooms.
+2. **Puka Beach Resort Guide: Staying on Boracay's Quiet North** — KW: _puka beach resort_ (Accommodation).
+3. **Is There an Oceanarium in Boracay? A First-Timer's Guide** — KW: _boracay oceanarium_ (Attraction) · ⚠ **blocked** — needs client detail (day-pass/add-ons, mermaid show, fur-seal & stingray encounters, snorkelling/scuba, fish spa, petting zone, aviary).
+4. **Boracay Day Pass Guide: What's Included and How to Choose** — KW: _boracay day pass_ (Experience).
+5. **How to Get from Manila to Boracay?** — KW: _manila to boracay_ (Experience) · flights, travel time, arrival guide.
+
+**GBP:** ~4 GBP posts/month, publish before month-end (see Masterfile "GBP Post" tab).
+**Carryover:** Nov's 6 articles already published (underwater hotel PH, beachfront resort Boracay, things to do, best time to visit, Puka Beach, how to get to Boracay).
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

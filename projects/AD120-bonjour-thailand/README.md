@@ -46,5 +46,17 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Location/store page:** demo built to capture "bakery + area/mall" listicle keywords and add franchise-credibility; store data being confirmed with client for **GBP audit + store pages**. Fix map pins before go-live.
 - **Content:** Nov bakery listicles (best bakeries Bangkok, Fashion Island, Central Pinklao, mall bakeries, affordable bakery).
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. SEO/GEO scope only. TH submitted for approval first, then EN. All drafts **pending Tín's review** — Claude never sends to client._
+
+**New blogs — Dec 2026 cluster (Velocity · articles < 350 words):**
+1. **Best Bakeries in Bangkok** / ร้านเบเกอรี่แนะนำในกรุงเทพฯ — KW: _best bakeries Bangkok_ · **Draft: Phương 3/11 · Publish 5/11** · honest selection criteria (Bonjour not auto #1).
+2. **Best Affordable Bakeries in Bangkok** / ร้านเบเกอรี่ราคาไม่แพงในกรุงเทพฯ — KW: _affordable bakery Bangkok_.
+3. **Best Bakeries in Bangkok Malls** / ร้านเบเกอรี่แนะนำในห้างกรุงเทพฯ — KW: _bakeries in Bangkok malls_.
+4. **Best Bakeries in Central Pinklao** / …เซ็นทรัล ปิ่นเกล้า — KW: _bakery Central Pinklao_.
+5. **Best Bakeries in Fashion Island** / …แฟชั่นไอส์แลนด์ — KW: _bakery Fashion Island_.
+
+**Ongoing Infrastructure (local-SEO buildout, parallel):** optimise Homepage, Our Story, Contact/NAP, Menu, Snack Box & Catering, Franchise (Nuong 30/10) + build **store-location pages** — national hub + Bangkok pillar + priority branch pages (Central Pinklao, Fashion Island, Lotus Sukhumvit 50, Chamchuri Square, MRT Lat Phrao) and province pillars (Nonthaburi, Chonburi/Si Racha, Rayong, Chiang Mai, Khon Kaen, Pathum Thani, Samut Prakan). Confirm store data + fix map pins before go-live.
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).
