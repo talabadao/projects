@@ -2,8 +2,9 @@
 
 **Purpose:** every morning, crawl a project's live context (Slack + Asana + Drive/Sheets), update the repo, extract urgent tasks (today + this week), **propose** Asana tasks with deadlines, and DM Tín a morning brief. **Draft-first**: the bot never creates Asana tasks or posts to any channel on its own — it proposes; Tín approves.
 
-- **Pilot scope:** HOP101 Ad-Lib Hotels only. Extend later by adding project codes to the loop.
-- **Schedule:** 07:30 Asia/Ho_Chi_Minh daily.
+- **Scope:** ALL active projects (every project in `projects/_INDEX.md` with a live Masterfile/Slack channel). Skips on-hold/onboarding with no channel (AD23 K Partners, AD126 Port Royal, AD0/HOP0 internal). Runs via background subagents (one per project / small batches) to keep context lean.
+- **Schedule:** 07:24 Asia/Ho_Chi_Minh daily.
+- **Live:** `trig_01S7NTxk7qYnGSVhANFJtsGX` — fires into Tín's working session, posts the brief in-chat + Slack DM.
 - **Owner/reviewer:** Tín (controls approval; also reviews outline + content in the content pipeline — see `content-pipeline.md`).
 - **Status:** _not yet live._ Connectors in automated sessions are currently limited, so this is documented for a human (or a connector-enabled Claude session) to wire up.
 

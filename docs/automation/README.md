@@ -4,9 +4,9 @@ Two self-contained processes another Claude session (connector-enabled) can run.
 
 | Playbook | What it does | Schedule | Status |
 |---|---|---|---|
-| [`daily-context-bot.md`](./daily-context-bot.md) | Each morning: crawl a project's Slack/Asana/Drive context, update the repo, extract urgent tasks (today + this week), **propose** Asana tasks, DM Tín a brief. | 07:24 Asia/Ho_Chi_Minh daily | Documented, not live |
-| [`content-pipeline.md`](./content-pipeline.md) | Monthly: Content Plan → outline → review → write → review → Google Doc → Drive/Sheet → draft Slack to AM → client revision → custom HTML. | On demand / monthly | Documented, not live |
+| [`daily-context-bot.md`](./daily-context-bot.md) | Each morning: crawl **all active projects'** Slack/Asana/Drive context, update the repo, extract urgent tasks (today + this week), **propose** Asana tasks, post a brief in-chat + DM Tín. | 07:24 Asia/Ho_Chi_Minh daily | **LIVE** — `trig_01S7NTxk7qYnGSVhANFJtsGX` |
+| [`content-pipeline.md`](./content-pipeline.md) | Monthly: Content Plan → outline → review → write → review → Google Doc → Drive/Sheet → draft Slack to AM → client revision → custom HTML. | On demand / monthly | Documented; test starts with Ad-Lib |
 
-**Pilot for both:** HOP101 Ad-Lib Hotels.
+**Daily crawl scope:** all active projects. **Content pipeline test pilot:** HOP101 Ad-Lib Hotels first.
 **Reviewer of outline + content:** this repo's Claude / Tín.
-**Why not live yet:** connectors are limited in automated sessions — Tín will wire these up (or run them in a connector-enabled session). The runbook prompt in `daily-context-bot.md` is paste-ready.
+The daily bot runs live in Tín's working session (it has the connectors). The content pipeline is executed by a separate writing agent; Tín/this session reviews outline + draft via GitHub.
