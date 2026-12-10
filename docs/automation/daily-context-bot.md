@@ -2,7 +2,7 @@
 
 **Purpose:** every morning, crawl a project's live context (Slack + Asana + Drive/Sheets), update the repo, extract urgent tasks (today + this week), **propose** Asana tasks with deadlines, and DM Tín a morning brief. **Draft-first**: the bot never creates Asana tasks or posts to any channel on its own — it proposes; Tín approves.
 
-- **Scope:** ALL active projects (every project in `projects/_INDEX.md` with a live Masterfile/Slack channel). Skips on-hold/onboarding with no channel (AD23 K Partners, AD126 Port Royal, AD0/HOP0 internal). Runs via background subagents (one per project / small batches) to keep context lean.
+- **Scope:** ALL projects whose README has a Slack channel ID — includes AD23 K Partners (`C03NF2BKCHH`), AD126 Port Royal (`C0CLXC210H2`), AD0 #artemis-marketing (`C096XC8JLKS`), HOP0 #hop-marketing (`C09625ME6LB`). Skip only a project with no channel at all. Runs via background subagents (one per project / small batches) to keep context lean.
 - **Schedule:** 07:24 Asia/Ho_Chi_Minh daily.
 - **Live:** `trig_01S7NTxk7qYnGSVhANFJtsGX` — fires into Tín's working session, posts the brief in-chat + Slack DM.
 - **Owner/reviewer:** Tín (controls approval; also reviews outline + content in the content pipeline — see `content-pipeline.md`).

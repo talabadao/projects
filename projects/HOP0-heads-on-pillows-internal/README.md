@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1205290169815069
 - **Google Drive:** _TBD / internal_
-- **Slack:** #hop-marketing · workspace `T027KRHMLV6`
+- **Slack:** #hop-marketing · `C09625ME6LB` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_

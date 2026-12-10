@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1204320104350322
 - **Google Drive:** [K Partners](https://drive.google.com/drive/folders/1DJ1T2NmLqqkaSaTMK6JUR_o3yKwFWISk) (`1DJ1T2NmLqqkaSaTMK6JUR_o3yKwFWISk`)
-- **Slack:** #k-partners · workspace `T027KRHMLV6`
+- **Slack:** #k-partners · `C03NF2BKCHH` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
