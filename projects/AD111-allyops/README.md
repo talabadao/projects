@@ -20,7 +20,7 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1212975361116485
-- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
+- **Google Drive:** [AD111 - AllyOps](https://drive.google.com/drive/folders/1_7rs78IVxcrc4uEBAMNii5Xq02AZp4AF) (`1_7rs78IVxcrc4uEBAMNii5Xq02AZp4AF`)
 - **Slack:** #allyops-seo · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)

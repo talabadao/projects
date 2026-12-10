@@ -20,7 +20,7 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1210645053578944
-- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
+- **Google Drive:** [AD91 - Capital World Group](https://drive.google.com/drive/folders/1UghA07oDdnUyctWklfHMkFYc8E30zfpz) (`1UghA07oDdnUyctWklfHMkFYc8E30zfpz`)
 - **Slack:** #capital-world-group · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)

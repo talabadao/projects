@@ -20,7 +20,7 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1213412390381497
-- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
+- **Google Drive:** [AD113 - WeWine](https://drive.google.com/drive/folders/1rsFHyVfF3hSPsE8f4EjPD0i8YiLnAnLL) (`1rsFHyVfF3hSPsE8f4EjPD0i8YiLnAnLL`)
 - **Slack:** #wewine · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)

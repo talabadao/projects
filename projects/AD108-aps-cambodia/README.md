@@ -20,7 +20,7 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1212593632164586
-- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
+- **Google Drive:** [AD108 - APS Cambodia](https://drive.google.com/drive/folders/1inTOQFCkG_DhLP_eViRXbmzcwT94YT5r) (`1inTOQFCkG_DhLP_eViRXbmzcwT94YT5r`)
 - **Slack:** #aps-cambodia · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)

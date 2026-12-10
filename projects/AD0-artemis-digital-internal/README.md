@@ -20,7 +20,7 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1210623404522152
-- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
+- **Google Drive:** [AD/HOP0 - Internal](https://drive.google.com/drive/folders/1uM7I9bS10tD0WzGtL584zkr0KelhGidj) (`1uM7I9bS10tD0WzGtL584zkr0KelhGidj`)
 - **Slack:** #artemis-marketing · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)

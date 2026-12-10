@@ -20,7 +20,7 @@
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1221055075788520
-- **Google Drive:** _TBD — AD folders not reachable via the Drive connector (grant access; see repo README §7)_
+- **Google Drive:** [AD126 - Port Royal](https://drive.google.com/drive/folders/1167bHhjf1ljwuePFcCh3zR-3r4VQVy1Q) (`1167bHhjf1ljwuePFcCh3zR-3r4VQVy1Q`)
 - **Slack:** #port-royal · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)

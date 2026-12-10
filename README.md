@@ -146,7 +146,7 @@ Connectors available to AI tools in this workspace (as of setup): **Google Drive
 
 Per-project links (specific Drive folder, Asana project, Slack channel) live in each project's `README.md`.
 
-> **Note on Drive access (still open):** HOP per-project folders are captured. The AD project folders are still **not reachable** via the Drive connector even after reconnecting a new Google account (the 6 folder IDs return *not found*, and name search finds nothing). Likely the specific folders aren't shared with the connected account, or the folder IDs are stale. Action: share those AD folders with the connected account (Editor), or send fresh folder links. Brand guidelines are instead stored **in-repo** per project (see below), so this no longer blocks content work.
+> **Note on Drive access (resolved ✅ 2026-12-10):** After reconnecting a new Google account, the Drive connector now reaches both the HOP master folder `3. CLIENTS` (`1MlVGpfwiva48gti68qQJZTITZj162qeO`) and all AD project folders (Capital World, WeWine, K Partners, APS Cambodia, AllyOps, Port Royal) — each project README now links its real folder. The agency masterfile sheet **`[All Clients]`** lives in the CLIENTS folder: `11KsPH95zeYyMakONOXCLrjv6XAJzXNaZ9_wNwAViihQ`. Only the stale Round-1 link `1ZFdR9M...` remains *not found* (obsolete — ignore). Brand guidelines are also stored **in-repo** per project (see below).
 
 ## 7b. How projects are run (pipeline)
 
