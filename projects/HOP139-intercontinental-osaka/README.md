@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO/GEO Masterfile - InterContinental Osaka](https://docs.google.com/spreadsheets/d/1PhmpbVh7gdfU18ZUYfthgwHcNSA4pLGnOtMMbijG1BI/edit) (`1PhmpbVh7gdfU18ZUYfthgwHcNSA4pLGnOtMMbijG1BI`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

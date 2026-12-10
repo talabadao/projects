@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [[2026] SEO/GEO Masterfile - I'Msignia Beachfront Resort](https://docs.google.com/spreadsheets/d/1BFsFZujemR4kdZ3b2eoQW8LnRMrLUCkSgnJAFeXgTRw/edit) (`1BFsFZujemR4kdZ3b2eoQW8LnRMrLUCkSgnJAFeXgTRw`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

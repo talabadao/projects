@@ -137,9 +137,10 @@ The authoritative data lives outside this repo and is pulled in / distilled here
 
 | Source | Link |
 |---|---|
-| Google Drive (all projects, folder 1) | https://drive.google.com/drive/folders/1MlVGpfwiva48gti68qQJZTITZj162qeO |
-| Google Drive (all projects, folder 2) | https://drive.google.com/drive/folders/1ZFdR9MOLN8OzqpElo1t46GcfeK8sqBB9 |
-| Asana (portfolio of all projects) | https://app.asana.com/0/portfolio/1219968414922288/1220421584256440 |
+| Google Drive — HOP master `3. CLIENTS` | https://drive.google.com/drive/folders/1MlVGpfwiva48gti68qQJZTITZj162qeO |
+| Agency masterfile — **HOP `[All Clients]`** | https://docs.google.com/spreadsheets/d/11KsPH95zeYyMakONOXCLrjv6XAJzXNaZ9_wNwAViihQ/edit |
+| Agency masterfile — **(AD) SEO/GEO Masterfile - Artemis Digital** | https://docs.google.com/spreadsheets/d/1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw/edit |
+| Asana (portfolio of all projects) | https://app.asana.com/1/1200720378024251/portfolio/1219968414922288 |
 | Slack (workspace) | https://app.slack.com/client/T027KRHMLV6/ |
 
 Connectors available to AI tools in this workspace (as of setup): **Google Drive, Docs, Sheets, Slides, Asana, Slack, Gmail, Calendar, Meetings** (plus Canva, Figma, Vercel).

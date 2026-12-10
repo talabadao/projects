@@ -1,28 +1,28 @@
 # CODEOWNERS — who must approve changes before they merge to `main`.
 #
-# HOW TO ACTIVATE: replace @TIN-GITHUB-USERNAME below with Tín's real GitHub
-# handle (or a team like @talabadao/leads). Then turn on branch protection on
-# `main` with "Require review from Code Owners" (see docs/team-workflow.md).
+# Code owner is set to @talabadao (Tín). To finish activating, turn on a branch
+# ruleset on `main` with "Require a pull request" + "Require review from Code
+# Owners" + block force-pushes/deletions (see docs/team-workflow.md, step 4).
 #
 # Rule: a PR that changes any "important" file needs Tín's review.
 # A PR that changes ONLY a project's logs/ (or root logs/) needs no review —
 # so members can log their work freely, but cannot alter the hub's structure.
 
 # Default: everything is owned by Tín (needs review).
-*                               @TIN-GITHUB-USERNAME
+*                               @talabadao
 
 # Core hub files — explicitly owned by Tín.
-/README.md                      @TIN-GITHUB-USERNAME
-/CLAUDE.md                      @TIN-GITHUB-USERNAME
-/docs/                          @TIN-GITHUB-USERNAME
-/templates/                     @TIN-GITHUB-USERNAME
-/.github/                       @TIN-GITHUB-USERNAME
-/.claude/                        @TIN-GITHUB-USERNAME
-/projects/_INDEX.md             @TIN-GITHUB-USERNAME
+/README.md                      @talabadao
+/CLAUDE.md                      @talabadao
+/docs/                          @talabadao
+/templates/                     @talabadao
+/.github/                       @talabadao
+/.claude/                        @talabadao
+/projects/_INDEX.md             @talabadao
 # Brand guidelines are reference inputs — owned (members shouldn't change brand rules).
-/projects/**/brand/             @TIN-GITHUB-USERNAME
+/projects/**/brand/             @talabadao
 # Each project's README (context header) is owned too.
-/projects/**/README.md          @TIN-GITHUB-USERNAME
+/projects/**/README.md          @talabadao
 
 # EXCEPTION — logs have NO owner, so log-only PRs merge without Tín's review.
 # (A pattern with no owner removes the requirement for that path.)

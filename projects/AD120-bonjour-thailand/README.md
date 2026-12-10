@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO/GEO Masterfile - Bonjour Thailand](https://docs.google.com/spreadsheets/d/1We9vtpqHYuWbMCCJvCylW1sFzo9wVZQX2omv9thbfec/edit) (`1We9vtpqHYuWbMCCJvCylW1sFzo9wVZQX2omv9thbfec`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

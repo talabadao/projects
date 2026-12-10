@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** [`./brand/brand-guidelines.md`](./brand/brand-guidelines.md) ✅
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Masterfile - Alpine Country Holidays](https://docs.google.com/spreadsheets/d/1EupG2DB33lDXCTsvJv41mfSmDHV8m8XNMscPB62EW74/edit) (`1EupG2DB33lDXCTsvJv41mfSmDHV8m8XNMscPB62EW74`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO//GEO MasterFile - Ad-Lib Hotels](https://docs.google.com/spreadsheets/d/11yQx8W4ooSNoZ5GIrdlkchNAecFD3Fd3wS9Qo7gcel4/edit) (`11yQx8W4ooSNoZ5GIrdlkchNAecFD3Fd3wS9Qo7gcel4`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

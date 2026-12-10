@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO/GEO Masterfile - Holiday Inn Resort Bali Nusa Dua 2026/2027](https://docs.google.com/spreadsheets/d/1p9ZAISpuj_Fk954dnacXtgfz2shaqNMkm81AeWTwK9Q/edit) (`1p9ZAISpuj_Fk954dnacXtgfz2shaqNMkm81AeWTwK9Q`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

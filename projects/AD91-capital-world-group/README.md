@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** [`./brand/brand-guidelines.md`](./brand/brand-guidelines.md) ✅
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO/GEO Masterfile - Capital World Group](https://docs.google.com/spreadsheets/d/1R7kV_HYKj8NhQ8orC2XmGbRcNRtqlVd0ll2QJiDAjZk/edit) (`1R7kV_HYKj8NhQ8orC2XmGbRcNRtqlVd0ll2QJiDAjZk`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [SEO//GEO Masterfile 2026 - AllyOps](https://docs.google.com/spreadsheets/d/1M1CNvqoY-7a3HC-34jesjBfVAFUktXXmjUZmoVYggYc/edit) (`1M1CNvqoY-7a3HC-34jesjBfVAFUktXXmjUZmoVYggYc`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

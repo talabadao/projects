@@ -25,7 +25,8 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** _TBD — not found by name; check the project's Drive folder (new projects may use the SEO/GEO Plan sheet until a Masterfile is created)._
+- **Onboarding (SEO/GEO):** [Port Royal | SEO/GEO On-Boarding Questions](https://docs.google.com/spreadsheets/d/1WgWZEQAGirbRkd7gcvkvjb7GnFwe8scEL9WB_7y9eM8/edit) (`1WgWZEQAGirbRkd7gcvkvjb7GnFwe8scEL9WB_7y9eM8`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

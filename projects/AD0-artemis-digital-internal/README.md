@@ -25,7 +25,7 @@
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
-- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** [(AD) SEO/GEO Masterfile - Artemis Digital [agency-wide]](https://docs.google.com/spreadsheets/d/1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw/edit) (`1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw`)
 - **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview

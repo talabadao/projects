@@ -52,3 +52,26 @@
 **Done:** Filled the real Drive folder links into the 6 AD project READMEs + AD0; updated README §7 Drive note to "resolved"; embedded the IDs into the generator (`enrich3.py`).
 
 **Open:** per-project Masterfile sheet IDs still `_TBD_` (need to open each folder) — pull on next pass if wanted.
+
+---
+
+## Follow-up 2 (same day) — AD deep-dig + Masterfiles mapped
+
+**Asked by:** Tín — "đào tiếp" + GitHub username = `talabadao`.
+
+**Done:**
+1. **CODEOWNERS activated** — set owner to `@talabadao` (replaced the placeholder); rewrote the activation comment to point at team-workflow step 4.
+2. **Masterfiles mapped** for 12 client projects + the agency AD masterfile (found via a single Drive name-search for `Masterfile` sheets):
+   - AD91 Capital World · AD113 WeWine · AD108 APS Cambodia · AD111 AllyOps · AD120 Bonjour Thailand
+   - HOP101 Ad-Lib · HOP111 Pullman PQ · HOP98 Alpine · HOP167 Sukosol · HOP117 I'Msignia · HOP139 IC Osaka · HOP149 HIR Bali Nusa Dua
+   - AD0 internal → **(AD) SEO/GEO Masterfile - Artemis Digital** `1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw`
+   - Each project README `Key inputs → Masterfile` now links the real sheet.
+3. **README §7** now lists the two agency masterfiles (HOP `[All Clients]`, AD Artemis Digital) and fixes the Asana portfolio + Drive source links.
+4. **Port Royal** (AD126, new): added its SEO/GEO On-Boarding Questions sheet as a key input.
+
+**Still TBD (no Masterfile found by name):** HOP145 Jackalope, AD23 K Partners, AD126 Port Royal, HOP173 City Backpackers, HOP175 Mumma's, HOP0 — new projects likely still on the SEO/GEO Plan sheet; their README Masterfile note was clarified accordingly.
+
+**Key Drive IDs captured this pass:**
+- (AD) agency masterfile: `1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw`
+- WeWine Content Playbook `1UiLj960vEnKa33eV3dPLqkItGd69qZQjC7yZpliJ4_g`; WeWine Onboarding `1vKQ4ZzO5m7Fv5EKQ11Y2__4THRnKQkqxk_KfS4Ot4W8`
+- APS Cambodia SEO//GEO folder `1oDzo3nqKrTO7YzflNkTC59FR2RTshFp7`; AllyOps SEO//GEO 2026 folder `1DNkKCO58lIej3CZqtyHxy1E6eV3B2dW1`
