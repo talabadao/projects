@@ -1,0 +1,27 @@
+# CODEOWNERS — who must approve changes before they merge to `main`.
+#
+# HOW TO ACTIVATE: replace @TIN-GITHUB-USERNAME below with Tín's real GitHub
+# handle (or a team like @talabadao/leads). Then turn on branch protection on
+# `main` with "Require review from Code Owners" (see docs/team-workflow.md).
+#
+# Rule: a PR that changes any "important" file needs Tín's review.
+# A PR that changes ONLY a project's logs/ (or root logs/) needs no review —
+# so members can log their work freely, but cannot alter the hub's structure.
+
+# Default: everything is owned by Tín (needs review).
+*                               @TIN-GITHUB-USERNAME
+
+# Core hub files — explicitly owned by Tín.
+/README.md                      @TIN-GITHUB-USERNAME
+/CLAUDE.md                      @TIN-GITHUB-USERNAME
+/docs/                          @TIN-GITHUB-USERNAME
+/templates/                     @TIN-GITHUB-USERNAME
+/.github/                       @TIN-GITHUB-USERNAME
+/projects/_INDEX.md             @TIN-GITHUB-USERNAME
+# Each project's README (context header) is owned too.
+/projects/**/README.md          @TIN-GITHUB-USERNAME
+
+# EXCEPTION — logs have NO owner, so log-only PRs merge without Tín's review.
+# (A pattern with no owner removes the requirement for that path.)
+/logs/
+/projects/**/logs/

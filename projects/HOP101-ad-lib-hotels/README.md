@@ -1,38 +1,42 @@
 # HOP101 · Ad-Lib Hotels
 
-> Heads On Pillows (HOP) · **Tier: Platinum** · PIC (SEO): Tín · Score: 3
+> Heads On Pillows (HOP) · **Tier: Platinum** · PIC: Tín · AM: Potter - AM · Score: 3
 
 | Field | Value |
 |---|---|
 | Project code | HOP101 |
 | Client / Brand | Ad-Lib Hotels |
-| Company | Heads On Pillows (HOP) |
-| Tier | Platinum (P) |
+| Company / Division | Heads On Pillows (HOP) |
+| Tier | Platinum |
 | Score | 3 |
-| PIC (SEO delivery) | Tín |
-| Account Manager (Asana owner) | Lan Anh - AM |
-| Latest Asana status | 9 Dec |
-| Pipeline stage | Active — ongoing delivery (P05–P06) |
-| Notes | — |
+| **PIC (Pod D roster)** | Tín |
+| Service PIC (Asana) | Tin - SEO |
+| Account Manager (AM) | Potter - AM |
+| Supervisor (SEN) | — |
+| Health · Review | — · IMPROVING |
+| Update cadence | Bi-weekly |
+| Start → End | 2026-01-12 → 2027-01-11 |
+| Asana note | Lead Tracking: Done |
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1212442179975650
 - **Google Drive:** https://drive.google.com/drive/folders/1x-exs1Pxekkc1Bz2NjjtLk5-MxoBKwbj
 - **Slack:** #ad-lib-hotels · workspace `T027KRHMLV6`
 
+## Key inputs (for task-skills — fetch only what the task needs)
+- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
+
 ## Overview
-_(Client/brand summary — pull from Drive Onboarding + Plan.)_
-_TBD_
+_TBD — pull from Drive Onboarding + Plan._
 
 ## Scope / Deliverables
-Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project-specific scope: _TBD (from Masterfile / Plan)._
+Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
 Active — ongoing delivery (P05–P06)
-_Details: TBD — pull latest from Asana status + Masterfile._
-
-## Delivery repo
-Per-pipeline, delivery work may live in a dedicated repo `talabadao/seo-<slug>`. Link: _TBD / none yet._
+_Details: TBD — latest in Asana + Masterfile._
 
 ## Logs
-See [`logs/`](./logs/) for the chronological history of prompts and work on this project.
+See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

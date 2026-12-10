@@ -2,6 +2,15 @@
 
 This repository (`talabadao/projects`) is the **context + log hub** for Tín (Tin Le Hoang) and Pod D at **Artemis Digital (AD)** and **Heads On Pillows (HOP)**. Read this before doing any work here.
 
+## ⚡ Quick dispatch (do this first — save tokens)
+**Don't read the whole repo.** For a task on a project:
+1. Find the project in [`projects/_INDEX.md`](./projects/_INDEX.md), open **only** `projects/<CODE>-<slug>/README.md`.
+2. Use [`docs/task-router.md`](./docs/task-router.md) to pick the skill + fetch **only** the inputs that task needs (e.g. brand guideline + keyword).
+3. Do the work as **drafts / pending review** — never send to a client.
+4. **Log it** in that project's `logs/` (golden rule §1).
+
+**Member vs owner:** members (Phương, Mable, …) may only add `logs/` + allowed status lines — **do not edit** `README.md`, `CLAUDE.md`, `docs/`, `templates/`, `_INDEX.md`, or any project README header unless Tín asks. Core changes go through a PR Tín reviews. See [`docs/team-workflow.md`](./docs/team-workflow.md).
+
 ## 0. Read order (always)
 1. [`README.md`](./README.md) — the master picture: team, projects, scoring, tiers, sources.
 2. [`docs/conventions.md`](./docs/conventions.md) — naming, branching, scoring, tiers, roles, logging.

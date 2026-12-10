@@ -1,38 +1,42 @@
 # AD0 · Artemis Digital (internal)
 
-> Artemis Digital (AD) · **Tier: —** · PIC (SEO): Mable · Score: –
+> Artemis Digital (AD) · **Tier: Internal (Asana: Diamond)** · PIC: Mable · AM: Samuel Walter · Score: –
 
 | Field | Value |
 |---|---|
 | Project code | AD0 |
 | Client / Brand | Artemis Digital (internal) |
-| Company | Artemis Digital (AD) |
-| Tier | — (—) |
+| Company / Division | Artemis Digital (AD) |
+| Tier | Internal (Asana: Diamond) |
 | Score | – |
-| PIC (SEO delivery) | Mable |
-| Account Manager (Asana owner) | Huy (Shaun) - SEO Manager |
-| Latest Asana status | Dec 7 |
-| Pipeline stage | Internal |
-| Notes | internal project — no tier/score · Slack channel to confirm |
+| **PIC (Pod D roster)** | Mable |
+| Service PIC (Asana) | Mable Tran - SEO |
+| Account Manager (AM) | Samuel Walter |
+| Supervisor (SEN) | — |
+| Health · Review | Healthy · MAINTENANCE |
+| Update cadence | Weekly |
+| Start → End | — → — |
+| Asana note | internal — no tier/score |
 
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1210623404522152
-- **Google Drive:** _TBD / internal_
-- **Slack:** #artemis-digital-vietnam · workspace `T027KRHMLV6`
+- **Google Drive:** _TBD — folder not accessible to the Drive connector; grant access (see repo README §7)_
+- **Slack:** #artemis-marketing · workspace `T027KRHMLV6`
+
+## Key inputs (for task-skills — fetch only what the task needs)
+- **Brand guideline:** _TBD — in the project's Drive folder_
+- **Masterfile (Plan + content tracking Sheet):** _TBD — in the project's Drive folder_
+- **Delivery repo:** `talabadao/seo-<slug>` — _TBD / none yet_
 
 ## Overview
-_(Client/brand summary — pull from Drive Onboarding + Plan.)_
-_TBD_
+_TBD — pull from Drive Onboarding + Plan._
 
 ## Scope / Deliverables
-Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project-specific scope: _TBD (from Masterfile / Plan)._
+Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md`](../../docs/seo-geo-pipeline.md). Project specifics: _TBD (from Masterfile / Plan)._
 
 ## Current status & next steps
 Internal
-_Details: TBD — pull latest from Asana status + Masterfile._
-
-## Delivery repo
-Per-pipeline, delivery work may live in a dedicated repo `talabadao/seo-<slug>`. Link: _TBD / none yet._
+_Details: TBD — latest in Asana + Masterfile._
 
 ## Logs
-See [`logs/`](./logs/) for the chronological history of prompts and work on this project.
+See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

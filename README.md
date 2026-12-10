@@ -23,7 +23,7 @@ It exists so that:
 
 ## 2. The team — Pod D ("Tín's team")
 
-**Pod D · 18 projects · score 42** — Tier spread: **Diamond 1 · Platinum 5 · Gold 7 · Silver 3**
+**Pod D · 19 projects (18 + AD126 new) · score 42** — Client-tier spread: **Diamond 1 · Platinum 5 · Gold 7 · Silver 3** (internal AD0/HOP0 + new AD126/HOP173/HOP175 not counted)
 
 | Person | Role | Projects | Score |
 |---|---|---:|---:|
@@ -37,10 +37,12 @@ Other collaborators referenced across projects: **Linh** (content, AD91), **Vân
 
 ## 3. Project roster
 
-Scores are per-project weights; `–` = no score yet (internal or incoming). The Status letter is the **client tier**: **D**iamond · **P**latinum · **G**old · **S**ilver (see §5).
+Scores are per-project weights; `–` = no score yet (internal or incoming). The Status letter is the **client tier**: **D**iamond · **P**latinum · **G**old · **S**ilver (see §5). The **AM** in each project README is the Asana *AM* field (not the project "owner").
 
-### Tín — Senior · Solutions Lead — 6 projects · score 19
-| Code | Project | Company | Score | Status | Notes |
+> ⚠️ **PIC to reconcile:** Asana *Service PIC* = **Tin** for **AD108, AD111, HOP149, HOP173, HOP175**, but this roster lists them under **Mable**. Kept as roster (Mable) + flagged in each project README — Tín to confirm who actually delivers.
+
+### Tín — Senior · Solutions Lead — 7 projects · score 19 _(AD126 new, unscored)_
+| Code | Project | Company | Score | Tier | Notes |
 |---|---|---|---:|:---:|---|
 | AD91 | [Capital World Group](./projects/AD91-capital-world-group/) | AD | 4 | D | content: Linh · cross-pod |
 | AD113 | [WeWine](./projects/AD113-wewine/) | AD | 4 | P | |
@@ -48,6 +50,7 @@ Scores are per-project weights; `–` = no score yet (internal or incoming). The
 | HOP111 | [Pullman Phu Quoc Beach Resort](./projects/HOP111-pullman-phu-quoc-beach-resort/) | HOP | 3 | P | |
 | HOP101 | [Ad-Lib Hotels](./projects/HOP101-ad-lib-hotels/) | HOP | 3 | P | |
 | HOP98 | [Alpine Country Holidays](./projects/HOP98-alpine-country-holidays/) | HOP | 2 | S | |
+| AD126 | [Port Royal](./projects/AD126-port-royal/) | AD | – | S | **new** · started 1 Dec · AM Mint Pham |
 
 ### Phương — SEO intern — 4 projects · score 10
 | Code | Project | Company | Score | Status | Notes |
@@ -107,9 +110,14 @@ Internal projects (`AD0`, `HOP0`) have no tier.
 .
 ├── README.md                 # This file — master context
 ├── CLAUDE.md                 # Operating rules for AI tools working in this repo
+├── .github/
+│   ├── CODEOWNERS            # Tín owns core files; logs are free for members
+│   └── pull_request_template.md
 ├── docs/
 │   ├── conventions.md        # Naming, branching, scoring, tier & logging conventions
-│   └── seo-geo-pipeline.md   # How Pod D runs a project (P01–P07 + approval gate)
+│   ├── seo-geo-pipeline.md   # How Pod D runs a project (P01–P07 + approval gate)
+│   ├── team-workflow.md      # Access control + logging mechanism (team setup)
+│   └── task-router.md        # Task → skill → inputs (read this, not the whole repo)
 ├── templates/
 │   ├── project-README.md     # Template for a new project folder
 │   └── prompt-log.md         # Template for a prompt/work log entry
@@ -138,7 +146,7 @@ Connectors available to AI tools in this workspace (as of setup): **Google Drive
 
 Per-project links (specific Drive folder, Asana project, Slack channel) live in each project's `README.md`.
 
-> **Note on Drive access:** the HOP master folder (link 1) lists one subfolder per HOP project — those links are captured. The AD master folder (link 2, `…1ZFdR9M…`) returned *not found* through the Drive connector during setup, so AD projects' Drive links are marked `_TBD_` pending an access/ID check. The AD per-project Drive folders aren't discoverable by name either (likely restricted sharing).
+> **Note on Drive access (action needed):** HOP per-project folders are captured. For AD, only **AD120** opened (and view-only) — it's shared "anyone-with-link"; the other AD folders are **invisible** to the connected Google Drive account, which means that account is **not a member of the `artemisdigital.com` domain**. To fix: in **claude.ai → Settings → Connectors → Google Drive**, check which Google account is connected, then **share the AD project folders with it (Editor)** or reconnect Drive as a `@artemisdigital.com` account. Until then AD Drive links stay `_TBD_`.
 
 ## 7b. How projects are run (pipeline)
 
@@ -151,4 +159,16 @@ Each client is delivered via the **SEO/GEO pipeline** (stages P01→P07, pivotal
 - **Humans:** start here, drill into a project folder for its context and log history.
 - **AI tools:** read [`CLAUDE.md`](./CLAUDE.md) first, then the relevant project folder. **Every prompt/request you act on must be logged** per the rules there.
 
-_Last updated: 2026-12-10 · Initial setup._
+## 9. Team & access control
+
+This hub is shared with the team. **Members can log their work but cannot change the important files.** The lock has 5 layers (Claude Code per-member branch → protected `main` → CODEOWNERS → Write-only roles → CLAUDE.md rules), and progress is tracked automatically through logs that flow to `main` as small PRs.
+
+→ Full mechanism + **Tín's one-time setup checklist** (default branch, members, branch protection, CODEOWNERS): **[`docs/team-workflow.md`](./docs/team-workflow.md)**.
+
+## 10. Working with Claude Code (don't re-read everything)
+
+To keep token use low, Claude follows a **router** instead of reading the whole repo: identify the project → open only its `README.md` → fetch only the inputs the task needs → do the work as drafts → log it.
+
+→ **[`docs/task-router.md`](./docs/task-router.md)** (task → skill → inputs). Example: *"write Dec content for WeWine"* → open `AD113-wewine/README.md` → grab WeWine brand guideline + Content Plan → `/outline` + `/write` → log.
+
+_Last updated: 2026-12-10 · v2 (enrichment + team mechanism)._
