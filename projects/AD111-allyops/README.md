@@ -48,5 +48,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Website rebuild:** kickoff Dec — review onboarding/brand/current site, competitor + design refs, draft sitemap & page structure with SEO input. Internal review **16 Dec**, share with client **17 Dec**. Website onboarding form received.
 - **Site tasks:** careers page + contact form routing to jobs@ (done), contact/about dropdown fixes.
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. Status words are the sheet's own; "Not start"/"Revamp" = not yet published._
+
+- **5 items (1 revamp + 4 new):** Revamp "Top 10 Virtual Assistant Services for Small Businesses" (SV 2,400); Live-Service Game Support (live service game support); Types of Data Annotation — image/text/video/audio (types of data annotation); Content Moderation Outsourcing Cost (content moderation outsourcing cost); How to Build 24/7 Customer Support Without Overhiring (24/7 customer support outsourcing).
+- **November status:** 5 items (BPO companies PH [revamp]; data annotation for AI startups; data labeling for content moderation; content moderation guidelines template; in-game chat & UGC moderation) — all Not start/Revamp → **NOT published** (drafts exist in-sheet but unpublished).
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

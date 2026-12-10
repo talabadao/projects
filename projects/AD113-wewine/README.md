@@ -47,5 +47,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Lead channels:** Zalo OA = high purchase-intent messages (main inflow from website); Messenger mostly from FB ads; hotline low.
 - **Reporting note:** keyword ranking pulled for the 1st–30th each month; data unreliable for some keywords → manual SERP check when insight and ranking table disagree.
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. "Lived" = published; blank status = not yet published. All pending review._
+
+- **10 items (blog/page · drafts exist, status blank = not yet published):** cách đọc nhãn chai rượu; quà tặng rượu vang tết (page); wine body là gì; chiết rượu vang là gì; ý nghĩa số năm trên chai rượu; tannin là gì; thuật ngữ lees; cách làm mulled wine; vang cho Valentine; vintage trong rượu vang (revamp page).
+- **November status:** 8 items, all **"Draft - Preparing" → NOT published** — Nov is still entirely in draft and should clear before Dec.
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

@@ -44,7 +44,12 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Content fixes:** drop Tomorrowland/Wonderfruit (held in Pattaya/Chonburi, not Bangkok) → use Bangkok-specific recurring events (*Christmas in Bangkok*, *Vijit Chao Phraya*, firework/Loy Krathong/NYE). EN+TH required; TH needs a native copywriter.
 - **Homepage redesign:** Figma → live demo (hero video desktop / static mobile, 9-room grid, auto "latest updates", sustainability section); EN+TH copy approved per section before publish.
 - **Technical:** PHP upgraded (was 8.1, vuln); **switched Yoast → Rank Math** (free redirects); GSC historical-data / wrong-address issue being resolved.
-- **⚠ Security:** **malware found on thesukosol.com** (fake plugins — "Forge Bridge", "Helix Plugin", etc. — stealing admin creds, hidden admin accounts) active since ~late Aug; AD Dev team cleaned it up at no extra cost (goodwill). Upsell openings: agency-managed hosting + a new website in 2027.
+- **⚠ Security:** **malware found on thesukosol.com** (fake plugins — "Forge Bridge", "Helix Plugin", "zonal-recorder-run", "ionic-optimizer" — stealing admin creds, hidden admin accounts) active since ~late Aug; AD Dev team cleaned it up at no extra cost (goodwill). Upsell openings: agency-managed hosting + a new website in 2027.
+- **Engagement:** 12-month contract from **1 Oct 2026**, SEO/GEO (8–10 keyword themes). Scope = use thesukosol.com explicitly for the **Bangkok** property (old sukosolhotels.com is 1980s-era); possible **new-website build 2027** (upsell).
+- **Nov content status:** 4 articles EN+TH (hotel near Central World, Things to Do in Bangkok, Vijit Chao Phraya 2026, Christmas in Bangkok) + 4 GBP posts — **delayed** (client busy late Nov); 3 published **1 Dec**, remaining TH approved 4 Dec, **homepage approved + published 8 Dec**. Nov work slipped into early Dec.
+- **Wedding keywords (local input):** use งานแต่งพิธีไทย (Thai ceremony) / งานแต่งพิธีจีน (Chinese ceremony) — Sukosol offers both; also lean on Siam/Paragon/Siam Square (2 BTS stops).
+- **Offsite:** OTA + NAP audit (TripAdvisor, Thai platforms); GBP ≥1 post/week; digital PR — Tatler Thailand (Sukosol family on the cover).
+- **Tech detail:** GSC historical data missing (only from 8 Nov; ask client to share the old https:// property); http→https wrong-address flagged; client added the agency as a hosting admin (HostGator).
 
 ## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. SEO/GEO scope only. EN+TH (TH needs a native copywriter). All drafts **pending review** — Claude never sends to client._

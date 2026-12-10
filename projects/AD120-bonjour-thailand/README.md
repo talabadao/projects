@@ -45,6 +45,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Translation pain point:** client (and the previous agency) found TH translations unnatural → now using a Thai freelancer + proofreader; search-intent calls — keep "snack box" in English, translate "franchise" (แฟรนไชส์); keep header/footer terms consistent.
 - **Location/store page:** demo built to capture "bakery + area/mall" listicle keywords and add franchise-credibility; store data being confirmed with client for **GBP audit + store pages**. Fix map pins before go-live.
 - **Content:** Nov bakery listicles (best bakeries Bangkok, Fashion Island, Central Pinklao, mall bakeries, affordable bakery).
+- **Engagement:** 6-month prepaid, service **Oct 2026 → Mar 2027**; market Thailand, TH primary + EN. First 2 months weighted toward **store-location landing pages** over net-new blogs.
+- **Nov content status:** the 5 bakery listicles — **EN approved/published mid-Nov**; **TH versions delayed** by translation-quality issues, delivered through early Dec (prioritised Best-Bakeries-BKK + Fashion-Island first, extra proofread before client).
+- **Location page:** **approved by client (3 Dec)**; fix misaligned map pins before go-live. Store-info sheet being confirmed by client → then GBP audit + per-store pages this month.
+- **GBP:** 100+ stores; request access at **Business Group level** (not per-store); ~38–42 shared initially, some unverified. **Lead = successful franchise enquiry form** (not generic Contact Us).
+- **To confirm w/ client:** founding year EN(2001) vs TH(2003); which products/stores to prioritise building first.
 
 ## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. SEO/GEO scope only. TH submitted for approval first, then EN. All drafts **pending Tín's review** — Claude never sends to client._

@@ -45,5 +45,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **GEO insight:** rising bookings attributed to **ChatGPT referral**, but from unusual countries → likely group/business travel; AM following up with client for optimisation angle.
 - **Ops:** GA4 access was lost and restored via phone verification (contact via AM Theo).
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. "Publish" = published; blank = not yet published._
+
+- **5 page revamps + 1 translation (status blank):** revamp existing Discover-Phu-Quoc pages — Tien Son Peak, Phu Quoc Ridgeback Dogs, Mot Islet, Mediterranean/Sunset Town, Ice Jungle; + translate into KO/CN/VN/JP.
+- **November status:** 5 items (ngọc trai, suối tranh, dinh cậu [New]; Duong Dong Town, VinWonders [Revamp]) + 1 translation — all blank → **NOT published** (only the April 2026 rows are marked Publish).
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

@@ -50,5 +50,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **GBP:** monthly posts (Nov due EOW, Dec following week).
 - _Context:_ Black Friday hotel revenue ≈ A$210k (SEO = organic side of that; PPC separate).
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. Status "Brief"/blank; blank = not yet started._
+
+- **4 new articles (status blank — not yet at Brief stage):** Conference Venues on the Mornington Peninsula (Events); Brunch on the Mornington Peninsula (Restaurant); Australia Day on the Mornington Peninsula (Seasonal); Babymoon Packages — Jackalope wellness retreat (Events).
+- **November status:** 5 items (event venues; birthday party venues; Merricks winery restaurant; vineyards; MP restaurants) — status blank → **NOT published** (only Aug/Sep reached Brief).
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

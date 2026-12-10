@@ -48,5 +48,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Social:** 12 posts/month; media library limited → content **Option 1** (AD provides monthly briefs + shot lists, client staff captures raw photos/short videos).
 - **SEO/GEO plan:** delivered 4 Dec (see Masterfile / Plan links above).
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the cloned Masterfile — foundation phase; Dec items are technical, not articles._
+
+- **4 Infrastructure / "Optimize" drafts (not articles):** Homepage (_hostel brisbane_ 1,300; incl. remove noindex, single H1, meta, Hotel/LodgingBusiness schema, GA4/GTM); Rooms / Private-rooms pages (_private room brisbane_); Events / Things-to-do hub (_things to do in brisbane_, _brisbane to gold coast_ 4,400); Site-wide technical (AI-crawler access, sitemap, /llms.txt, NAP lock, GSC/GA4).
+- **November status:** no November rows — the plan starts at Dec (foundation). Velocity articles are placeholdered Jan–Jul 2027. **Nothing to publish yet.**
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

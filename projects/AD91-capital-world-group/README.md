@@ -47,5 +47,12 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Content:** Nov–Dec top-of-funnel **fabric-material cluster** (wool/merino, silk, polyamide, linen, elastane, cupro, woven, polyester, cotton types, bamboo, GSM/fabric weight) + garment-making / OEM-vs-ODM / Vietnam knitwear pieces + **HP Vina landing page**.
 - **Watch:** client repeatedly flags Ninh Bình vs Nam Định mix-ups and HP Vina / Kiara asset swaps — proofread location + brand facts.
 
+## December 2026 tasks (from Masterfile "Content Monitor" · as of 2026-12-10)
+_Distilled from the Masterfile. Status words are the sheet's own ("Uploaded" = live)._
+
+- **5 new blog posts — already Uploaded (live):** Softest Cloth Material; Fabric Testing Standards; Plus-Size Grading Myths That Cost Brands Money; Air vs. Sea Freight for Small Apparel Batches; Fast Fashion vs. Sustainable Fashion (Environmental Impact).
+- **GBP:** none this month.
+- **November status:** 12 posts, all **Uploaded → Nov fully published.**
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

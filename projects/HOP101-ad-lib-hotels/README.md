@@ -47,5 +47,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Dec–Feb plan:** festive — Christmas + NYE (both branches), CNY ready in Dec, Songkran in Feb.
 - **Also requested:** Executive report; consolidate backlinks (only AD-created ones); update actual traffic + AI visibility in the SEO/GEO plan; Polylang language switcher is separate from translation QA.
 
+## December 2026 tasks (from Masterfile "4. Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. Honest note: the Dec/Nov blocks are unfilled template rows._
+
+- **Placeholder only — nothing planned yet.** Dec has 6 empty template rows (3 article slots + 3 Thai-translation slots), no titles / keywords / status.
+- **November status:** same — 6 empty placeholder rows → **not published / unplanned.** (Real filled content in this sheet only runs Mar–Jul 2026; Aug onward is placeholder.) → **Needs a content plan built before drafting.**
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

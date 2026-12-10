@@ -45,7 +45,12 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Dec rainy-season angle:** flood-free, safe **covered drop-off**, low-traffic/quiet area, smooth transport.
 - **Content:** Nov = Lunar New Year + Christmas (published), Meeting Room + Best Business Resort (revising per above).
 - **Constraints (IHG-owned):** client manages only balinusadua.holidayinnresorts.com; IHG owns the main site + GBP and doesn't allow agency GTM on the booking engine → flag attribution gaps in reports. Cyber Sale pop-up handled on-site (dates to match the offer page).
-- **Reporting:** Nov report + **executive report (1 Aug → 30 Nov)** due **22 Dec** for the renewal discussion.
+- **Reporting:** Nov report + **executive report (1 Aug → 30 Nov)** due **22 Dec** for the renewal discussion (Dec shown as a separate month-to-date, not mixed with full months).
+- **Account churn:** previous PIC (Alen) resigned end-Oct → project briefly stalled; Tín's team took over 17 Nov (Mable = delivery PIC, Potter = AM). Client pushes hard on turnaround + reporting cadence.
+- **Content status:** Christmas & Lunar New Year **published** (live); Meeting Room + Best Business Resort being **revised** per client re-angle (seaside weddings / stay-near-ITDC / Breakfast-On-Us family).
+- **Cyber Sale:** on-site AI pop-up with CTA to the client offer page; keep pop-up + offer-page dates in sync (extended to 15 Dec; client flip-flopped on the extension).
+- **Tracking gap:** the GTM container can't be placed on the IHG booking engine (IHG bars agency GTM) → only form submits + "Book Now" clicks tracked; flag attribution gaps in reports. GBP is IHG-owned → no GBP posts possible.
+- **Earlier scope:** title/meta optimisation, sitemap fix, factsheet; German keywords targeted but German isn't yet a site language (needs client to add).
 
 ## December 2026 tasks (from Masterfile "3. Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. SEO/GEO scope only. Status letters are the sheet's own; drafts are **pending Tín's review** — Claude never sends to client._

@@ -47,5 +47,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Social:** 12 posts/month; media library limited (no video) → content **Option 1** (AD briefs + shot lists, client captures raw). Strategy delivery by **17 Dec**; Meta Business setup to be guided in upcoming meetings.
 - **SEO/GEO plan:** delivered 4 Dec (see Masterfile / Plan links above).
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the cloned Masterfile — foundation phase; Dec items are technical, not articles._
+
+- **4 Infrastructure / "Optimize" drafts (not articles):** Homepage (_hostel cairns_ 880; single H1, meta, Hotel/LodgingBusiness schema, sameAs, GA4/GTM); Rooms / Dorms pages (_cheap hostels cairns_); Tours & Things-to-do hub (_things to do in cairns_, _cairns to Daintree / Cape Tribulation_); Site-wide technical (AI-crawler access, robots/sitemap, /llms.txt, FAQPage schema, GSC/GA4).
+- **November status:** no November rows — the plan starts at Dec (foundation). Velocity articles are placeholdered Jan–Oct 2027. **Nothing to publish yet.**
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

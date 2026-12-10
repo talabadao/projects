@@ -47,5 +47,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Content:** seasonal pivot to **summer** (little snow) — Thredbo/Jindabyne/Crackenback activities, spas, cafés, restaurants, trout fishing, Kosciuszko, Christmas in Jindabyne. Remove "Birchwood" mentions.
 - **Note:** Thredbo properties Omaru 3 & 4 drop off from end Aug.
 
+## December 2026 tasks (from Masterfile "5. Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. Honest note: the Dec/Nov blocks are empty._
+
+- **Placeholder only — nothing planned yet.** Dec = 3 empty rows ("Dec 2026", no topic/title/status). GBP tab ("7. Google Business Profile") is empty.
+- **November status:** 3 empty rows → **not published / unplanned.** Last populated rows are Oct 2026 "Not started"; published items only run through April 2026. → **Content stalled since ~May; needs a refreshed plan.**
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

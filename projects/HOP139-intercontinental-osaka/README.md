@@ -47,5 +47,11 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Content:** 2 months delivered at a time with a feedback deadline. JP/KR require **native proofreading** — client flagged grammar errors, mistranslations, wrong admission prices, leftover editorial notes, URL/article mismatches.
 - **Renewal:** executive report (Aug→Nov 2026) + a 12-month 2027 forecast plan requested.
 
+## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. Note: the "Status" column holds the content action (New / New Topic / Remove), not publish state — "published" is judged by a filled live URL (EN/KO/JP/ZH)._
+
+- **7 blog items (multi-language EN/KO/JP/ZH):** Osaka Anniversary Trip Guide (_best hotel for anniversary osaka_); Executive Dining Guide — entertaining clients (_best business dinner osaka_); Best Cafes & Coffee in Umeda [Remove]; Osaka Winter Illuminations walking guide (seasonal); Month-by-month Festivals in Osaka; Osaka Subway Guide for Tourists; Walking Around Umeda — art, parks, architecture.
+- **November status:** 7 items briefed (business-traveller guide, executive lounge, Michelin [Remove], local food, Grand Green/Umekita Park, best time to visit 2026, nightlife) — **no live URLs → NOT published** (briefed only; Aug–Oct rows do have URLs).
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

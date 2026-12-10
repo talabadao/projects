@@ -40,5 +40,11 @@ Standard Artemis **SEO/GEO** engagement — see [`../../docs/seo-geo-pipeline.md
 ## Current status & next steps
 ⚠️ **At-risk — budget review.** Client is cutting toward ~USD 1,000/mo and weighing options: SEO/GEO-only (narrow to 3–5 core keyword themes), Ads-only, or blended SEO+Ads (Slack, Nov–Dec 2026). Recurring GTM tracking drop-outs after the client's AWS/PHP migrations. Next steps: finalise the reduced-scope keyword plan with the client, keep GTM/tracking stable, continue monthly executive reporting.
 
+## December 2026 tasks (from Masterfile "5. Content Plan" · as of 2026-12-10)
+_Distilled from the Masterfile. Honest note: entries are generic, no titles/keywords; the sheet does not track publish status._
+
+- **5 generic placeholders (category Properties):** 3 New "real-estate project" articles + 2 Revamps of underperforming articles — no titles or keywords assigned yet.
+- **November status:** 5 rows, same pattern. **The Status column is blank for every row in the sheet**, so publish state isn't tracked here → treat Nov as unconfirmed/unplanned; cross-check with the PIC. (Project flagged At-risk.)
+
 ## Logs
 See [`logs/`](./logs/) — **every task on this project must be logged here** (see [`../../docs/team-workflow.md`](../../docs/team-workflow.md)).

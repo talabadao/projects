@@ -43,7 +43,12 @@ _Distilled from the project's Slack channel — SEO/GEO scope only; Ads/Creative
 - **Property:** I'Msignia Beachfront Resort — underwater-room beachfront resort with an **Oceanarium**, Boracay, Philippines.
 - **SEO content:** Nov = 6 drafts (underwater hotel Philippines, beachfront resort Boracay, things to do in Boracay, best time to visit, Puka beach, how to get to Boracay) + 4 GBP posts/month.
 - **Dec content:** family resort (splash pool / Kids' Cove), Puka beach guide, **Oceanarium guide** (blocked — needs client detail on add-ons/day-pass, mermaid show, fur-seal & stingray encounters, snorkelling/scuba, fish spa, petting zone, aviary), Boracay day pass, Manila→Boracay travel.
-- _Note: visible-AI reels and media-asset quality are SMM/Ads concerns, handled by the creative/PPC pods._
+- **Nov published in full:** 6 articles + 4 GBP posts all live (confirmed 1 Dec). Cadence: article drafts before 15th / publish before 20th; GBP drafts before 10th / publish before month-end.
+- **Dec:** 5 article drafts + 4 GBP drafts sent 10 Dec. **Oceanarium** article blocked on a client question list (day-pass & add-on pricing, mermaid show times, fur-seal & stingray encounters, snorkel/scuba, fish spa, petting zone, aviary).
+- **Plan calibration (client via AM):** official name **"I'Msignia Beach Front Resorts"** (plural "Resorts"); soft opening 12 Nov; Oct baseline **597 Google + 117 AI-tool visits**; **non-branded organic = main KPI** (branded reported separately); stretch 20–30% above base; peaks Dec + Mar–May, slow Jun–Aug (rainy).
+- **Content rules:** "best-of" listicles allowed but I'Msignia first, no competitor prices/links, minimise competitor mentions early; feature complimentary land+sea transfers for direct bookings (2-night min); Dec service-page copy updates approved to draft.
+- **Tech:** switching Yoast→Rank Math (free redirects) pending vendor-clause check; GBP received was the **Beach Club** profile, not the resort → need the correct GBP; add the GTM container to the booking page; SiteMinder tracking. SEO budget 28M VND.
+- _Note: visible-AI reels and media-asset quality are SMM/Ads concerns, handled by the creative/PPC pods (they also proposed 12 feed posts vs the contracted 14/month)._
 
 ## December 2026 tasks (from Masterfile "Content Plan" · as of 2026-12-10)
 _Distilled from the Masterfile. SEO/GEO scope only. All drafts are **pending Tín's review** — Claude never sends to client._
