@@ -1,0 +1,70 @@
+# Conventions
+
+How this repo is named, branched, scored, and logged. Keep this file in sync with reality.
+
+## 1. Project codes & folders
+
+- **Prefix** = company: `AD` = Artemis Digital, `HOP` = Heads On Pillows.
+- **Number** = the project's ID (as used in Asana / internal tracking). `AD0` and `HOP0` are the internal company projects.
+- **Folder** = `projects/<CODE>-<slug>/`, where `<slug>` is the project name lowercased, spaces → hyphens, punctuation removed.
+  - Example: `HOP111` "Pullman Phu Quoc Beach Resort" → `projects/HOP111-pullman-phu-quoc-beach-resort/`.
+- **Incoming / unassigned code:** use the slug alone (e.g. `projects/city-backpackers/`) and set code `TBD` until an official code is issued.
+
+## 2. People (PIC = Person In Charge)
+
+| Name | Role |
+|---|---|
+| Tín (Tin Le Hoang) | Senior · Solutions Lead · Pod D lead |
+| Phương | SEO intern |
+| Mable | Consultant |
+
+Other names seen in projects: Linh (content), Vân (former PIC), Daisy (support), Mahony Group (client group for incoming hostels).
+
+## 3. Scoring (verified)
+
+- Each active project has a **score** (observed values: 2, 3, 4) — a weight/effort number.
+- **Person score** = sum of that person's project scores.
+- **Pod score** = sum of all project scores.
+- Internal (`AD0`, `HOP0`) and incoming projects carry **no score** (`–`) until assigned.
+- Verified at setup: Tín 19, Phương 10, Mable 13, Pod 42.
+
+> If a project's score changes, update: the project README, `projects/_INDEX.md`, the person's total and the pod total in the root `README.md`.
+
+## 4. Status codes (D / P / G / S) — DEFINITION PENDING
+
+Each active project carries one status letter. Pod counts at setup: **D 1 · P 5 · G 7 · S 3**.
+
+| Code | Meaning |
+|:---:|---|
+| D | _pending Tín's definition_ |
+| P | _pending Tín's definition_ |
+| G | _pending Tín's definition_ |
+| S | _pending Tín's definition_ |
+
+**Do not guess these.** Once Tín defines them, fill this table and the one in `README.md` §5.
+
+## 5. Branching & workflow
+
+| Branch | Purpose |
+|---|---|
+| `main` | Canonical source of truth. Complete and current at all times. |
+| `project/<CODE>-<slug>` | Focused work on one project — logs, drafts, deliverables. Merge back to `main` when ready. |
+| `claude/<topic>-<id>` | Ad-hoc AI working branches created by the harness; merged or discarded. |
+
+Rules:
+- Keep `main` buildable/readable — it's what external tools read for context.
+- Merge project branches back to `main` once the work **and its log** are committed.
+- No force-push on shared branches. No PRs unless Tín asks.
+
+## 6. Logging format
+
+- Location: `projects/<CODE>-<slug>/logs/YYYY-MM-DD-<short-slug>.md` (project work) or root `logs/` (repo-wide work).
+- Use [`../templates/prompt-log.md`](../templates/prompt-log.md).
+- Every acted-on request gets an entry. Record the request, the actions, the sources read, the outputs (files/commits), and open questions.
+
+## 7. Dates & timezone
+
+- Use ISO dates `YYYY-MM-DD` everywhere.
+- Assume Asia/Ho_Chi_Minh (UTC+7) unless a source says otherwise.
+
+_Last updated: 2026-12-10._
