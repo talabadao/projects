@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1215698807432173
 - **Google Drive:** https://drive.google.com/drive/folders/1I6ylJaVdFKNh0FShqLGog_WO2pnOtUVG
-- **Slack:** #intercontinental-osaka · workspace `T027KRHMLV6`
+- **Slack:** #intercontinental-osaka · `C0BAL9D1CE5` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_

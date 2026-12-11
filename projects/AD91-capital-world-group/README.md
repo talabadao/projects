@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1210645053578944
 - **Google Drive:** [AD91 - Capital World Group](https://drive.google.com/drive/folders/1UghA07oDdnUyctWklfHMkFYc8E30zfpz) (`1UghA07oDdnUyctWklfHMkFYc8E30zfpz`)
-- **Slack:** #capital-world-group · workspace `T027KRHMLV6`
+- **Slack:** #capital-world-group · `C0934GF76H0` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** [`./brand/brand-guidelines.md`](./brand/brand-guidelines.md) ✅

@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1220046353684287
 - **Google Drive:** https://drive.google.com/drive/folders/1HdaWUJt6rhn5upk5-0aqLLQU4lniTUZB
-- **Slack:** #city-backpackers · workspace `T027KRHMLV6`
+- **Slack:** #city-backpackers · `C0CCXJP8JTX` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_

@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1212975361116485
 - **Google Drive:** [AD111 - AllyOps](https://drive.google.com/drive/folders/1_7rs78IVxcrc4uEBAMNii5Xq02AZp4AF) (`1_7rs78IVxcrc4uEBAMNii5Xq02AZp4AF`)
-- **Slack:** #allyops-seo · workspace `T027KRHMLV6`
+- **Slack:** #allyops-seo · `C0AAGE0N4NB` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_

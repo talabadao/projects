@@ -21,7 +21,7 @@
 ## Links
 - **Asana:** https://app.asana.com/1/1200720378024251/project/1220046353684441
 - **Google Drive:** https://drive.google.com/drive/folders/1buQNIHjobB2QdvdZTQZ8BB4IgjQeSOAd
-- **Slack:** #mumma-hostel-cairns · workspace `T027KRHMLV6`
+- **Slack:** #mumma-hostel-cairns · `C0CCWLU7XC3` · workspace `T027KRHMLV6`
 
 ## Key inputs (for task-skills — fetch only what the task needs)
 - **Brand guideline:** _TBD — paste into `./brand/brand-guidelines.md`_
