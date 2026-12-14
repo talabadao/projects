@@ -142,6 +142,7 @@ The authoritative data lives outside this repo and is pulled in / distilled here
 | Agency masterfile — **(AD) SEO/GEO Masterfile - Artemis Digital** | https://docs.google.com/spreadsheets/d/1w7uDjW9ZEnvH7KcRphYJNCMpezG1axkCMP0xtrl1AKw/edit |
 | Asana (portfolio of all projects) | https://app.asana.com/1/1200720378024251/portfolio/1219968414922288 |
 | Slack (workspace) | https://app.slack.com/client/T027KRHMLV6/ |
+| **Writer / Freelancer Management** (Drive folder) | https://drive.google.com/drive/folders/1G0B-umJqKZBO4Z6lMfnhsuOdO4dx6F64 — distilled in [`docs/freelancer-management.md`](./docs/freelancer-management.md) |
 
 Connectors available to AI tools in this workspace (as of setup): **Google Drive, Docs, Sheets, Slides, Asana, Slack, Gmail, Calendar, Meetings** (plus Canva, Figma, Vercel).
 
